@@ -4,7 +4,7 @@
     "total_processos": 979,
     "total_lotes": 10750,
     "total_itens": 18008,
-    "atualizado_em": "20261202_072642"
+    "atualizado_em": "20261202_114658"
   },
   "processos": [
     {
@@ -327158,50 +327158,6 @@
       ]
     },
     {
-      "id": "2-DLE-121-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1219-2026",
-      "modalidade": "DISPENSA ELETRÔNICA",
-      "situacao": "AGUARDANDO DISPUTA",
-      "condutor": "ISLA LIMA SILVA",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "25/11/2026 10:19",
-      "inicio_recepcao": "25/11/2026 12:00",
-      "fim_recepcao": "02/12/2026 06:59",
-      "inicio_disputa": "02/12/2026 07:30",
-      "objeto": "Aquisição de pedestais organizadores de fila com fita retrátil personalizada para atender às necessidades da Secretaria Municipal de Administração, conforme as condições, quantidades e exigências do Aviso de Contratação Direta, do Termo de Referência e de seus anexos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DOnjNczt6Ig4%2FGqylOqK7DUaJsnjyD6ENyFnslqxOgD5jIKqFAd4smfuNYwDUA2GT6CUcDGSKgB6Gk%2FMh10NHANYCUpDmt1h_N_qL8UWgs2A%3D",
-      "total_lotes": 1,
-      "total_itens": 1,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "PEDESTAL ORGANIZADOR DE FILA",
-          "fase": "AGUARDANDO DISPUTA",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "Endereço indicado pela Secretaria Municipal de Administração",
-          "garantia": "Mínimo de 12 meses",
-          "valor_referencia": "10.479,30",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "PEDESTAL ORGANIZADOR DE FILA COM FITA RETRÁTIL PERSONALIZADA: em material cromado inox, com fita retrátil em nylon resistente, com 5 cm de largura e 2,00 m de comprimento, com logotipo personalizado em toda a extensão da fita. Cassete em plástico de alta resistência, com sistema de auto encaixe. Tubo em aço inoxidável, com sistema de encaixe para recepção tripla de fita. Calota estampada em alumínio de 2,0 mm. Base redonda em ferro fundido, com pintura antioxidante preta e borracha protetora de piso. Cor cromada. Dimensões aproximadas: altura de 92 cm, base com 34 cm de diâmetro e tubo com 7,5 cm de diâmetro. Peso de 8 kg. Logotipo a ser fornecido no momento da emissão da Ordem de Serviço.",
-              "unidade": "UNID",
-              "quantidade": "26,00",
-              "valor_referencia": "403,05"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-205-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "1141 / 2026",
@@ -328140,50 +328096,6 @@
       ]
     },
     {
-      "id": "PE-141-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "801/2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "HABILITAÇÃO",
-      "condutor": "JONATAS DA SILVA SOUSA",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "22/09/2026 09:06",
-      "inicio_recepcao": "13/10/2026 08:00",
-      "fim_recepcao": "27/10/2026 10:15",
-      "inicio_disputa": "27/10/2026 10:30",
-      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO VEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DmDfAHoBKzSAtUHOsew9xXzTrxrkSuvr50y7f4YHeZZCF4kmVcLZzky9lCn1OivMleWcGxI6AkBUpJPsFQxfy8kH_xKjS5KqVVpKR5Z8b7L8%3D",
-      "total_lotes": 1,
-      "total_itens": 1,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "Rastreamento e monitoramento veicular",
-          "fase": "HABILITAÇÃO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "201.548,16",
-          "vencedor": "TORKYS SISTEMAS E EQUIPAMENTOS LTDA ME",
-          "melhor_oferta": "55.408,32",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinados à gestão da frota de frota, por meio de sistema informatizado em plataforma web e aplicativo móvel, com monitoramento em tempo real, dos deslocamentos, paradas, velocidades, eventos e demais informações operacionais da frota, emissão de relatórios gerenciais e transmissão de dados por tecnologia GPS/GSM/GPRS ou superior, contemplando o fornecimento, em regime de comodato, dos equipamentos rastreadores, acessórios e demais componentes necessários ao pleno funcionamento da solução, incluindo conectividade de dados, instalação, configuração, ativação, manutenção preventiva e corretiva, substituição de equipamentos quando necessária, disponibilização de sistema web para até 5 usuários simultâneos, suporte técnico e garantia de funcionamento durante toda a vigência contratual.",
-              "unidade": "SERV",
-              "quantidade": "264,00",
-              "valor_referencia": "763,44"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "CD-005-2025",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "758/2025",
@@ -328348,42 +328260,130 @@
       ]
     },
     {
-      "id": "PE-027-2024",
+      "id": "2-DLE-121-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "705/2024",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "SUSPENSO",
-      "condutor": "VICTOR KINIDEL DETHLING",
+      "numero_adm": "1219-2026",
+      "modalidade": "DISPENSA ELETRÔNICA",
+      "situacao": "DISPUTA",
+      "condutor": "ISLA LIMA SILVA",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "15/05/2024 18:26",
-      "inicio_recepcao": "16/05/2024 08:00",
-      "fim_recepcao": "12/06/2024 09:45",
-      "inicio_disputa": "12/06/2024 10:00",
-      "objeto": "Contratação de instituição financeira para prestação de serviços bancários para centralização, gerenciamento e processamento de créditos da folha de pagamento dos servidores, a fim de atender as demandas da Prefeitura de Teixeira de Freitas, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DJO9bJSnAAC4cs5Vs%2FbbV52SZ5l7x1P%2FD1NXYWOp2UVtZtWk8li%2F0MyOvxMXJxnftDGcp3khHwRE7FZmL9m1dx5g68F0c81_lYnl%2FFkAudJI%3D",
+      "publicacao": "25/11/2026 10:19",
+      "inicio_recepcao": "25/11/2026 12:00",
+      "fim_recepcao": "02/12/2026 06:59",
+      "inicio_disputa": "02/12/2026 07:30",
+      "objeto": "Aquisição de pedestais organizadores de fila com fita retrátil personalizada para atender às necessidades da Secretaria Municipal de Administração, conforme as condições, quantidades e exigências do Aviso de Contratação Direta, do Termo de Referência e de seus anexos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DH%2F0H9vyqG%2FtKATgQHMxirhZsG_GDiC9SeCDhQ4IlH_B5nbZ6rn82CdRspom2iJeO6hAoXdQJiKzmeepjVxX6byvf6jXF3mr_GysMTEeBfhQ%3D",
       "total_lotes": 1,
       "total_itens": 1,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "LOTE 01",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
+          "titulo": "PEDESTAL ORGANIZADOR DE FILA",
+          "fase": "DISPUTA",
+          "tipo": "GLOBAL",
           "quantidade": "1",
-          "intervalo_minimo": "100,00",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "6.052.150,00",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "Endereço indicado pela Secretaria Municipal de Administração",
+          "garantia": "Mínimo de 12 meses",
+          "valor_referencia": "10.479,30",
           "vencedor": "",
           "melhor_oferta": "0,00",
           "total_itens": 1,
           "itens": [
             {
               "numero": "1",
+              "especificacao": "PEDESTAL ORGANIZADOR DE FILA COM FITA RETRÁTIL PERSONALIZADA: em material cromado inox, com fita retrátil em nylon resistente, com 5 cm de largura e 2,00 m de comprimento, com logotipo personalizado em toda a extensão da fita. Cassete em plástico de alta resistência, com sistema de auto encaixe. Tubo em aço inoxidável, com sistema de encaixe para recepção tripla de fita. Calota estampada em alumínio de 2,0 mm. Base redonda em ferro fundido, com pintura antioxidante preta e borracha protetora de piso. Cor cromada. Dimensões aproximadas: altura de 92 cm, base com 34 cm de diâmetro e tubo com 7,5 cm de diâmetro. Peso de 8 kg. Logotipo a ser fornecido no momento da emissão da Ordem de Serviço.",
+              "unidade": "UNID",
+              "quantidade": "26,00",
+              "valor_referencia": "403,05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-141-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "801 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "CANCELADO",
+      "condutor": "JONATAS DA SILVA SOUSA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "27/08/2026 17:04",
+      "inicio_recepcao": "31/08/2026 08:00",
+      "fim_recepcao": "18/09/2026 08:15",
+      "inicio_disputa": "18/09/2026 08:30",
+      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO\nVEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Dsrtd%2FXUBRhxUr_UuCscCLrw693f8hyquFNGUYZ1p59Xn7ZuLwHcGS10WNDLztUd1Egbu8HiWRmw3cumgRsQd7o16ISAzj109bAnheQqcVmE%3D",
+      "total_lotes": 1,
+      "total_itens": 1,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "MONITORAMENTO VEICULO",
+          "fase": "CANCELADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "201.548,16",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinadosà gestão da frota de frota, por meio de sistema informatizado emplataforma web e aplicativo móvel, com monitoramento emtempo real, dos deslocamentos, paradas, velocidades, eventos edemais informações operacionais da frota, emissão de relatóriosgerenciais e transmissão de dados por tecnologiaGPS/GSM/GPRS ou superior, contemplando o fornecimento, emregime de comodato, dos equipamentos rastreadores, acessóriose demais componentes necessários ao pleno funcionamento dasolução, incluindo conectividade de dados, instalação,configuração, ativação, manutenção preventiva e corretiva,substituição de equipamentos quando necessária,disponibilização de sistema web para até 5 usuários simultâneos,suporte técnico e garantia de funcionamento durante toda avigência contratual.",
+              "unidade": "SER",
+              "quantidade": "264,00",
+              "valor_referencia": "763,44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-027-2024",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "705/2024",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "HOMOLOGADO",
+      "condutor": "MAGDA DE SELES GUIMARÃES",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "13/06/2024 18:49",
+      "inicio_recepcao": "14/06/2024 08:00",
+      "fim_recepcao": "10/07/2024 13:45",
+      "inicio_disputa": "10/07/2024 14:00",
+      "objeto": "O objeto da presente licitação é a contratação de INSTITUIÇÃO FINANCEIRA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES, a fim de atender as demandas da Secretaria Municipal de Administração, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Dt2L5J_4JkomnBJ9wagDXHurSl8teZFwL2lomYBuaR3UjT9qVyZrJhAByjCbmjqhwG%2FprTK8NPjIrFOfg1cK8Y7_dZbK%2FtO0BzPK5SlASMBE%3D",
+      "total_lotes": 1,
+      "total_itens": 1,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "SERVIÇOS BANCÁRIOS",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "6.052.150,00",
+          "vencedor": "ITAÚ UNIBANCO S.A.",
+          "melhor_oferta": "6.053.000,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
               "especificacao": "CONTRATAÇÃO DE INSTITUIÇÃO FINANCEIRA: ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS/BA.",
-              "unidade": "SERVIÇO",
+              "unidade": "UN",
               "quantidade": "1,00",
               "valor_referencia": "6.052.150,00"
             }
