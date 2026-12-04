@@ -2,9 +2,9 @@
   "metadata": {
     "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
     "total_processos": 979,
-    "total_lotes": 10753,
-    "total_itens": 17996,
-    "atualizado_em": "20261202_160431"
+    "total_lotes": 10750,
+    "total_itens": 17993,
+    "atualizado_em": "20261204_130808"
   },
   "processos": [
     {
@@ -293246,112 +293246,6 @@
       ]
     },
     {
-      "id": "5-DLE-106-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "902/2026",
-      "modalidade": "DISPENSA ELETRÔNICA",
-      "situacao": "JULGAMENTO",
-      "condutor": "ISAQUE SILVA DOS SANTOS",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "07/10/2026 11:49",
-      "inicio_recepcao": "07/10/2026 11:50",
-      "fim_recepcao": "14/10/2026 08:15",
-      "inicio_disputa": "14/10/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de MATERIAIS E EQUIPAMENTOS PARA A PADARIA COMUNITÁRIA (material de consumo) e (material permanente), a fim de atender as necessidades da Secretaria Municipal de Promoção Social",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DZl3oS3deDw1d8utgfj1NIzvZdVB8F2YAKBxpVvUfqHikkdqa%2FOyqpJ%2FHIL87ZADLERFI1Km7Z0Q_yt9w4OAJHHVE_8kCdmQYnM4UG8nfUKU%3D",
-      "total_lotes": 3,
-      "total_itens": 5,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "Saco plástico flexível personalizado para pães: medindo aproximadamente 40 x 60 cm",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "37.765,00",
-          "vencedor": "SUPORTE PRODUTOS HOSPITALARES LTDA",
-          "melhor_oferta": "37.765,00",
-          "total_itens": 3,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516171 Saco plástico flexível personalizado parapães:medindo aproximadamente 25 x 35 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,05 mm a 0,06 mm (50a 60 micras), garantindo resistência mecânica ao transporte euniformidade na aplicação da identidade visual. As embalagensdeverão ser fornecidas com personalização em impressão emflexografia de alta resolução, utilizando tintas estritamenteatóxicas e sem odor residual. O layout/arte em vetor seráfornecido pela Administração Pública após a homologação,contendo no mínimo a identidade visual oficial da PrefeituraMunicipal de Teixeira de Freitas, brasão institucional e demaisinformações do projeto 'Padaria Escola' definidas pelaSecretaria competente.",
-              "unidade": "KG",
-              "quantidade": "300,00",
-              "valor_referencia": "41,55"
-            },
-            {
-              "numero": "2",
-              "especificacao": "9900516173 Saco plástico flexível personalizado parapães:medindo aproximadamente 30 x 45 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,06 mm (60 micras),garantindo resistência mecânica ao transporte e uniformidade naaplicação da identidade visual. As embalagens deverão serfornecidas com personalização em impressão em flexografia dealta resolução, utilizando tintas estritamente atóxicas e sem odorresidual. O layout/arte em vetor será fornecido pelaAdministração Pública após a homologação, contendo nomínimo a identidade visual oficial da Prefeitura Municipal deTeixeira de Freitas, brasão institucional e demais informaçõesdo projeto 'Padaria Escola' definidas pela Secretariacompetente.",
-              "unidade": "KG",
-              "quantidade": "500,00",
-              "valor_referencia": "38,00"
-            },
-            {
-              "numero": "3",
-              "especificacao": "9900516174 Saco plástico flexível personalizado parapães:medindo aproximadamente 40 x 60 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,075 (75 micras),garantindo resistência mecânica ao transporte e uniformidade naaplicação da identidade visual. As embalagens deverão serfornecidas com personalização em flexografia de alta resolução,utilizando tintas estritamente atóxicas e sem odor residual. Olayout/arte em vetor será fornecido pela Administração Públicaapós a homologação, contendo no mínimo a identidade visualoficial da Prefeitura Municipal de Teixeira de Freitas, brasãoinstitucional e demais informações do projeto 'Padaria Escola'definidas pela Secretaria competente.",
-              "unidade": "KG",
-              "quantidade": "150,00",
-              "valor_referencia": "42,00"
-            }
-          ]
-        },
-        {
-          "numero": "2",
-          "titulo": "Seladora de Embalagens Plásticas Tipo Pedal Industrial (Sistema por Impulso)",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "3.603,72",
-          "vencedor": "AGRSOLUÇÕES INTEGRADAS LTDA",
-          "melhor_oferta": "3.188,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "5707611210 Seladora de Embalagens Plásticas Tipo PedalIndustrial (Sistema por Impulso):Comprimento de Solda (ÁreaÚtil): Mínimo de 40 cm (quarenta centímetros). Espessura daSolda: Mínimo de 3 mm a 5 mm. Garantindo uma vedaçãogrossa, hermética e resistente, que não se rompe com o pesodos pães durante o transporte. Tipo de Aquecimento: Sistemapor Impulso Eletrônico através de fita de Níquel Cromo(aquecimento instantâneo temporizado, com desligamentoautomático após a fusão do plástico). Controle de Temperatura:Painel com regulagem eletrônica de tempo de selagem(temporizador visual ou sonoro), permitindo o ajuste preciso paradiferentes espessuras de plástico (de 50 a 85 micras). EstruturaFísica: Chassi de pedestal confeccionado em chapa de açocarbono com pintura eletrostática epóxi anticorrosiva ou em açoinoxidável. Bancada/bandeja de apoio integrada com regulagemde altura, permitindo que o pacote de pães fique escorado deforma plana e nivelada durante a selagem. Acionamentomecânico via pedal ergonômico reforçado. Compatibilidade deMateriais: Própria para selagem de Polipropileno (PP),Polietileno (PEBD / PEAD) e plásticos aluminizados.",
-              "unidade": "UN",
-              "quantidade": "2,00",
-              "valor_referencia": "1.801,86"
-            }
-          ]
-        },
-        {
-          "numero": "3",
-          "titulo": "Fecho Plástico Tipo Amarrilho com Alma Metálica Interna (Arame Encapado)",
-          "fase": "FRACASSADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "1.268,40",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516175 Fecho Plástico Tipo Amarrilho com Alma MetálicaInterna (Arame Encapado):Composição Externa: Revestimentoem Polietileno (PE) ou Policloreto de Vinila (PVC) 100% virgem.O acabamento deve ser totalmente liso e plano (formatoachatado), sem rebarbas plásticas. Composição Interna (Alma):Núcleo composto por um fio de arame metálico de aço carbonogalvanizado (recozido), extrafino e maleável. Dimensões:Formato: Pré-cortado em hastes individuais retas. Comprimento:8 cm a 10 cm (medida ideal para abraçar o topo dos sacos depanificação sem sobrar ou faltar material). Largura externa:Aproximadamente 4,0 mm. Espessura do Arame Interno: Entre0,40 mm e 0,45 mm. Cor: Branca (padrão institucional neutro).",
-              "unidade": "KG",
-              "quantidade": "30,00",
-              "valor_referencia": "42,28"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-165-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "198 / 2026",
@@ -308488,50 +308382,6 @@
       ]
     },
     {
-      "id": "4-DLE-104-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "947/2026",
-      "modalidade": "DISPENSA ELETRÔNICA",
-      "situacao": "JULGAMENTO",
-      "condutor": "ISAQUE SILVA DOS SANTOS",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "27/10/2026 09:56",
-      "inicio_recepcao": "27/10/2026 10:00",
-      "fim_recepcao": "04/11/2026 08:15",
-      "inicio_disputa": "04/11/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de [URNAS PARA SUGESTÕES, RECLAMAÇÕES E ELOGIOS], a fim de atender as necessidades da Secretaria Municipal de Educação.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DyKZx_UPovcUWbVEmz3Htkcz0W1LuCOcP0lKXM5DEzC%2F5o9yl2d8ta8h8MDIBB%2Fnwnsh%2FRvIdIT%2FI181PMKpW3yDRWbgoBz6HHcp29GhcB6s%3D",
-      "total_lotes": 1,
-      "total_itens": 1,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "Urna para sugestões, reclamações e elogios",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "14.211,00",
-          "vencedor": "VELOX SERVICOS E COMERCIO LTDA",
-          "melhor_oferta": "14.211,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "6008911123 Urna para sugestões, reclamações e elogios:emplástico ABS fosco ou plotado (não transparente), cor azul royalou branco, dimensões mínimas: 30x20x40 cm (AxLxP), comfenda superior de 20x1 cm, tampa com chave para lacraçãosegura, base antiderrapante, resistente a impactos, capacidadepara 500 papéis A5, conforme NBR 14724 ou similar.",
-              "unidade": "UN",
-              "quantidade": "150,00",
-              "valor_referencia": "94,74"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-179-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "1159/2026",
@@ -311691,155 +311541,6 @@
               "unidade": "UN",
               "quantidade": "1.500,00",
               "valor_referencia": "15,14"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "PE-185-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1028 / 2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "JULGAMENTO",
-      "condutor": "JONATAS DA SILVA SOUSA",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "REGISTRO DE PREÇO",
-      "publicacao": "28/10/2026 09:37",
-      "inicio_recepcao": "30/10/2026 08:00",
-      "fim_recepcao": "12/11/2026 08:15",
-      "inicio_disputa": "12/11/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de gêneros alimentícios do tipo frios, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D0ngGMHm3biVkB%2FnzsVr%2FKHo5kGFHDlqQ_XCL2IqSPu9cXG8QLZ9eJFWUCy6qsAZ9tz3YWDBueI5DKo7%2FiFYFsv20dJNyoEbuTAc4Yfvdcpc%3D",
-      "total_lotes": 1,
-      "total_itens": 16,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "FRIOS",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "962.830,00",
-          "vencedor": "FH SUZARTE COMERCIO ALIMENTICIOS, PAPELARIA HIGIENE PESSOAL LTDA",
-          "melhor_oferta": "958.590,00",
-          "total_itens": 16,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516360 BEBIDA LÁCTEA:Com iogurte e polpa de frutas; elaborado a partir do leite reconstituído de soro de leite, açúcar, polpa de fruta; composto de estabilizante, acidulante, conservante; aromatizante, corante, espessante; sabor de morango; conservação ambiente entre 1 a 10 graus centígrados; validade mínima de 24 dias a contar da data da entrega; acondicionado em saco plástico de polietileno (sachê) de 150g, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgão competentes.",
-              "unidade": "Und.",
-              "quantidade": "1.250,00",
-              "valor_referencia": "5,10"
-            },
-            {
-              "numero": "2",
-              "especificacao": "9900516361 IOGURTE DIET:170g, leite desnatado preparado com pedaços de morango (maltodextrina, morango, amido modificado, aromatizante, corantes, espessante, goma xantana, conservador sorbato de potássio, acidulante, ácido lático), fermento lácteo, espessantes gelatina e goma guar, e edulcorante sucralose. Não contem Glúten",
-              "unidade": "Und.",
-              "quantidade": "3.000,00",
-              "valor_referencia": "4,96"
-            },
-            {
-              "numero": "3",
-              "especificacao": "9900516362 IOGURTE NATURAL SABOR AMEIXA:rico emnutrientes, embalagem com no mínimo 1.000 ml, contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "3.000,00",
-              "valor_referencia": "12,01"
-            },
-            {
-              "numero": "4",
-              "especificacao": "9900516363 IOGURTE SABOR COCO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "3.500,00",
-              "valor_referencia": "11,48"
-            },
-            {
-              "numero": "5",
-              "especificacao": "9900516364 IOGURTE SABOR MORANGO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "5.500,00",
-              "valor_referencia": "11,97"
-            },
-            {
-              "numero": "6",
-              "especificacao": "9900516365 MANTEIGA ANIMAL, COM SAL:de primeira,acondicionado em embalagem contendo 500 g. Contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "4.500,00",
-              "valor_referencia": "27,60"
-            },
-            {
-              "numero": "7",
-              "especificacao": "9900516366 MORTADELA FATIADA:elaborada com matéria prima selecionada, dentro dos padrões de higiene e qualidade, embalagem contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "KG",
-              "quantidade": "1.200,00",
-              "valor_referencia": "15,90"
-            },
-            {
-              "numero": "8",
-              "especificacao": "9900516367 PICOLÉ DE FRUTAS A BASE DEÁGUA:embalagem de no mínimo 50g, Contendo as informações como: identificação do produto, marca do fabricante, tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade, normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "8.000,00",
-              "valor_referencia": "3,90"
-            },
-            {
-              "numero": "9",
-              "especificacao": "9900516368 POLPA DE FRUTA SABOR GOIABA:embalagem:com 500 ml, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "9.500,00",
-              "valor_referencia": "11,86"
-            },
-            {
-              "numero": "10",
-              "especificacao": "9900516369 POLPA DE FRUTA SABOR GRAVIOLA:embalagem plástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "6.500,00",
-              "valor_referencia": "12,13"
-            },
-            {
-              "numero": "11",
-              "especificacao": "9900516370 POLPA DE FRUTA SABOR MANGA:embalagemplástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "9.500,00",
-              "valor_referencia": "10,92"
-            },
-            {
-              "numero": "12",
-              "especificacao": "9900516371 POLPA DE FRUTA SABORMARACUJÁ:embalagem plástica com 500 ml, contendo dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "4.500,00",
-              "valor_referencia": "13,00"
-            },
-            {
-              "numero": "13",
-              "especificacao": "9900516372 POLPA DE FRUTA SABOR ACEROLA:embalagemplástica contendo 1kg, com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "4.800,00",
-              "valor_referencia": "11,40"
-            },
-            {
-              "numero": "14",
-              "especificacao": "9900516373 PRESUNTO:de carne de boi fatiado. Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes",
-              "unidade": "KG",
-              "quantidade": "1.500,00",
-              "valor_referencia": "27,31"
-            },
-            {
-              "numero": "15",
-              "especificacao": "9900516374 QUEIJO, TIPO MUSSARELA,FATIADO:Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "4.000,00",
-              "valor_referencia": "37,20"
-            },
-            {
-              "numero": "16",
-              "especificacao": "9900516375 SORVETE:diversos sabores, embalagem de 2 litros, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes. tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade.",
-              "unidade": "Und.",
-              "quantidade": "1.000,00",
-              "valor_referencia": "26,81"
             }
           ]
         }
@@ -317256,146 +316957,6 @@
               "unidade": "Und.",
               "quantidade": "2,00",
               "valor_referencia": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "PE-190-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1134 / 2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "JULGAMENTO",
-      "condutor": "SERGIO CARNEIRO CAVALCANTI DE AZEVEDO",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "06/11/2026 14:00",
-      "inicio_recepcao": "10/11/2026 08:00",
-      "fim_recepcao": "23/11/2026 08:15",
-      "inicio_disputa": "23/11/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de Tubos em Polietileno de Alta Densidade (PEAD) e pasta lubrificante,  a fim de atender as demandas da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DWfDywoLkjGpKuBZX3nJGQIq3jRrELynZWAxTuoBuQmssbmewkOudXOB4Q7cluOHi%2Fzgtf2_7gE1Hd1E1UeuEN8CFGQ9RvemcPWU1HtR01F0%3D",
-      "total_lotes": 5,
-      "total_itens": 5,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "9900516415 TUBO PEAD DN 600 MM:tubo extrudado em PEAD (polietileno de alta densidade), de parede dupla, com superfície interna lisa e externa corrugada, união por sistema ponta e bolsa, fornecido em barras de 6 metros de comprimento. Cor preta, com pigmen",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "2.021.728,00",
-          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
-          "melhor_oferta": "2.000.000,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516415 TUBO PEAD DN 600 MM:tubo extrudado em PEAD (polietileno de alta densidade), de parede dupla, com superfície interna lisa e externa corrugada, união por sistema ponta e bolsa, fornecido em barras de 6 metros de comprimento. Cor preta, com pigmentação em negro de fumo, diâmetro nominal DN/DI 600 mm, baseado no diâmetro interno, classe de rigidez SN4, destinado a sistemas de drenagem e condução de águas pluviais, em conformidade com a Norma DNIT 094/2014",
-              "unidade": "Und.",
-              "quantidade": "800,00",
-              "valor_referencia": "2.527,16"
-            }
-          ]
-        },
-        {
-          "numero": "2",
-          "titulo": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetr",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "1.885.297,80",
-          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
-          "melhor_oferta": "1.699.998,40",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 800 MM (baseado no diâmetro interno), classe de rigidez SN4, conforme norma DNIT 094/2014",
-              "unidade": "Und.",
-              "quantidade": "380,00",
-              "valor_referencia": "4.961,31"
-            }
-          ]
-        },
-        {
-          "numero": "3",
-          "titulo": "9900516435 TUBO PEAD 1050-1000MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâmet",
-          "fase": "FRACASSADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "1.426.020,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516435 TUBO PEAD 1050-1000MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 1050-1000mm (baseado no diâmetro interno), classe de rigidez sn4, conforme norma DNIT 094/2014",
-              "unidade": "Und.",
-              "quantidade": "250,00",
-              "valor_referencia": "5.704,08"
-            }
-          ]
-        },
-        {
-          "numero": "4",
-          "titulo": "9900516436 TUBO PEAD 1200 MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâm",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "800.674,00",
-          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
-          "melhor_oferta": "800.674,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516436 TUBO PEAD 1200 MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 1200 MM (baseado no diâmetro interno), classe de rigidez SN4, conforme norma DNIT 094/2014",
-              "unidade": "Und.",
-              "quantidade": "100,00",
-              "valor_referencia": "8.006,74"
-            }
-          ]
-        },
-        {
-          "numero": "5",
-          "titulo": "9900516437 PASTA LUBRIFICANTE:para encaixe e montagem de tubos e conexões com junta elástica compatível com o material da tubulação e os anéis de vedação. Fornecido em balde com 2,4kg",
-          "fase": "JULGAMENTO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "42.273,00",
-          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
-          "melhor_oferta": "30.000,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516437 PASTA LUBRIFICANTE:para encaixe e montagem de tubos e conexões com junta elástica compatível com o material da tubulação e os anéis de vedação. Fornecido em balde com 2,4kg",
-              "unidade": "Und.",
-              "quantidade": "300,00",
-              "valor_referencia": "140,91"
             }
           ]
         }
@@ -323256,200 +322817,6 @@
       ]
     },
     {
-      "id": "2-DLE-122-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1115-2026",
-      "modalidade": "DISPENSA ELETRÔNICA",
-      "situacao": "RECEPÇÃO DE PROPOSTAS",
-      "condutor": "ISAQUE SILVA DOS SANTOS",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "27/11/2026 08:56",
-      "inicio_recepcao": "27/11/2026 09:00",
-      "fim_recepcao": "03/12/2026 07:15",
-      "inicio_disputa": "03/12/2026 07:30",
-      "objeto": "Contratação de empresa especializada para o fornecimento de equipamentos e materiais de sonorização, com prestação de serviços de instalação, a fim de atender às necessidades da Secretaria Municipal de Administração, conforme o Aviso de Contratação Direta, o Termo de Referência e seus anexos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DFOO_bjty8_22qQOyHxQzWp7rWxDAI_Sy3gfvhBG47CUWNhGWndpte827ehOycK3kSdfCf5nRzZrFQoQ60MN0UA7eeRwc31UgCmSiE0X9RMo%3D",
-      "total_lotes": 2,
-      "total_itens": 20,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "LOTE I - EQUIPAMENTOS E MATERIAIS DE SONORIZAÇÃO",
-          "fase": "RECEPÇÃO DE PROPOSTAS",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "Conforme aviso e TR",
-          "garantia": "Conforme aviso e TR",
-          "valor_referencia": "28.871,44",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 17,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "AMPLIFICADOR PRO 1600X - 400 W RMS - 2 CANAIS:potência máxima total de 400 W RMS em 4 ohms; potência máxima de 200 W RMS por canal em 4 ohms; 2 entradas INPUT CHA e CHB, com conectores P10; 4 saídas OUTPUT CHA e CHB, com conectores P10; 2 saídas SEND, com conectores P10; proteção por LED OVERLOAD e contra curto-circuito; função CLIP; fusível de 4 A; sistema de ventilação; consumo total de 560 W; capacitância da fonte de 10.800 µF; resposta de frequência de 10 Hz a 30 kHz; impedância de entrada de 10 kO, com faixa de frequência de 10 Hz a 10 kHz; alimentação de 127/220 V; dimensões aproximadas de 485 × 90 × 370 mm (A × L × P); peso aproximado de 8,16 kg. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "2,00",
-              "valor_referencia": "1.388,55"
-            },
-            {
-              "numero": "2",
-              "especificacao": "AMPLIFICADOR PWM 1600FM - 400 W RMS - 2 CANAIS:módulo Media Player com tela LCD de 2 polegadas, rádio FM com 18 posições de memória, entrada USB (pendrive), controle remoto e função Change Folder; potência máxima total, sem distorção, de 400 W RMS, sendo 200 200 W RMS em 4 ohms; 1 entrada para microfone MIC1 com função MIC PRIORITY (M.P.) e C.V.I.; 2 entradas para microfones MIC2 e MIC3 com conectores P10 (C.V.I.); 2 entradas auxiliares IN com conectores P10 (canais L/R); 2 entradas auxiliares A1 e A2 com conectores RCA estéreo (S.A.) e C.V.I.; 2 saídas SEND com conectores P10; 1 saída auxiliar LINE OUT com 2 conectores RCA estéreo; 2 saídas OUTPUT A e OUTPUT B, com 2 conectores P10 cada e C.V.I.; compatibilidade com 2 caixas de 8 ohms e 100 W RMS por canal ou 1 caixa de 4 ohms e 200 W RMS por canal; equalizador de 3 bandas: LOW, MID e HIGH; consumo total à potência máxima de 560 W RMS; proteção para alto-falantes, fusível e sistema OVERLOAD para proteção contra sobrecarga e curto-circuito; alimentação de 127/220 V; dimensões aproximadas de 485 × 90 × 370 mm (A × L × P); peso aproximado de 7,8 kg. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "2,00",
-              "valor_referencia": "1.771,00"
-            },
-            {
-              "numero": "3",
-              "especificacao": "CABO DE ÁUDIO BLINDADO PHILIPS 2 × 0,20 MM2:cabo para uso geral em instalações eletroeletrônicas e interligações em equipamentos de áudio, com 2 condutores de 0,20 mm² e blindagem. Vendido por metro. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "M",
-              "quantidade": "40,00",
-              "valor_referencia": "5,71"
-            },
-            {
-              "numero": "4",
-              "especificacao": "CABO P2 RCA 5 M - MONTAT:cabo para conexão de computador (PC) ao rack de áudio, com comprimento mínimo de 5 metros, equipado com conectores P2 e RCA, destinado à transmissão de sinal de áudio estéreo, compatível com equipamentos de sonorização e sistemas de áudio, com revestimento e construção adequados para uso em instalações internas. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "3,00",
-              "valor_referencia": "24,52"
-            },
-            {
-              "numero": "5",
-              "especificacao": "CAIXA ACÚSTICA F60 (PRETA) - 60 W RMS:caixa acústica para sistemas de sonorização, com potência RMS total de 60 W; alto-falante de 4 polegadas; tweeter Mylar de 1 polegada; sensibilidade de 92 dB; potência musical de 120 W; impedância de 8 ohms ou com transformadores; resposta de frequência de 80 Hz a 20 kHz; suporte de fixação; dimensões aproximadas de 140 × 120 × 210 mm (A × L × P); peso aproximado de 1,2 kg. EXCLUSIVO PARA ME/EPP",
-              "unidade": "UNID",
-              "quantidade": "60,00",
-              "valor_referencia": "202,25"
-            },
-            {
-              "numero": "6",
-              "especificacao": "CAPACITOR - 2.200 UF, 25 V:capacitor eletrolítico, com capacitância nominal de 2.200 UF e tensão de trabalho de 25 V, destinado à utilização em circuitos e equipamentos eletroeletrônicos compatíveis com suas especificações. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "8,00",
-              "valor_referencia": "3,93"
-            },
-            {
-              "numero": "7",
-              "especificacao": "FILTRO PARA MICROFONE: isolador de áudio e filtro de ruído para sistemas de sonorização, destinado à redução e eliminação de zumbidos, ruídos e interferências no sinal de áudio, especialmente aqueles decorrentes de loop de aterramento; faixa de resposta de frequência de aproximadamente 20 Hz a 50 kHz; conexão para sinal de áudio auxiliar, compatível com microfones, mesas de som, interfaces de áudio, amplificadores, instrumentos musicais e demais equipamentos de áudio compatíveis; estrutura compacta e resistente, com gabinete em liga de alumínio ou material equivalente; dispositivo passivo, de fácil instalação, adequado para utilização em sistemas de sonorização, estúdios e",
-              "unidade": "UNID",
-              "quantidade": "4,00",
-              "valor_referencia": "138,98"
-            },
-            {
-              "numero": "8",
-              "especificacao": "FIO BICOLOR PARA SOM 2 × 1 MM2 - PRETO/VERMELHO:fio paralelo bicolor para sistemas de som, com 2 condutores, seção nominal de 1 mm2, equivalente a aproximadamente 0,458 mm de diâmetro e bitola 16 AWG, nas cores preto e vermelho, destinado à conexão de alto-falantes e equipamentos de áudio. Fornecido em rolo, com comprimento mínimo de 1 metro. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "M",
-              "quantidade": "1.200,00",
-              "valor_referencia": "1,82"
-            },
-            {
-              "numero": "9",
-              "especificacao": "MICROFONE DING DONG F-AUDIO - GS20:microfone com método de conversão de energia capacitivo; resposta de frequência de 60 Hz a 16 kHz; padrão de captação cardioide (em forma de coração); impedância de saída de 200 O; sensibilidade de -42 dB ± 2 dB; alimentação por 2 pilhas, com tensão de 1,5 V em corrente contínua (DC). EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "3,00",
-              "valor_referencia": "246,11"
-            },
-            {
-              "numero": "10",
-              "especificacao": "PLUG P10 - MONO, METÁLICO, COM MOLA:plugue P10 mono, com corpo metálico e mola de proteção do cabo, destinado à conexão de microfones, instrumentos musicais, caixas acústicas, amplificadores e demais equipamentos de áudio compatíveis, com construção resistente e adequada para uso em sistemas de sonorização. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "10,00",
-              "valor_referencia": "8,86"
-            },
-            {
-              "numero": "11",
-              "especificacao": "POTENCIÔMETRO DE FIO:potenciômetro de fio, acompanhado de knob, destinado ao controle e ajuste de volume, intensidade ou demais parâmetros elétricos em equipamentos de áudio e sistemas de sonorização compatíveis; potência nominal de 4 W; resistência mínima de 1K (1.000 ohms). EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "2,00",
-              "valor_referencia": "28,22"
-            },
-            {
-              "numero": "12",
-              "especificacao": "PROTETOR DE SURTO:dispositivo de proteção contra surtos elétricos, destinado à proteção de equipamentos e sistemas de sonorização contra picos e transientes de tensão na rede elétrica; tensão de operação de 127/220 V em corrente alternada (Vca), com alimentação bivolt; dimensões aproximadas de 5,6 × 6,6 × 7,0 cm; compatível com equipamentos e sistemas elétricos de sonorização. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "2,00",
-              "valor_referencia": "41,25"
-            },
-            {
-              "numero": "13",
-              "especificacao": "RACK 5U PARA SOM - 470 MM:rack para acomodação e organização de equipamentos de áudio e sonorização, com capacidade de 5U (unidades de rack), estrutura adequada para instalação e fixação dos equipamentos. Dimensões aproximadas: profundidade de 470 mm, largura de 48,36 cm e altura de 28 cm. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "3,00",
-              "valor_referencia": "325,51"
-            },
-            {
-              "numero": "14",
-              "especificacao": "RÉGUA DE ENERGIA 6 TOMADAS PARA RACK 19:régua de energia para instalação em rack padrão 19 polegadas, com 6 tomadas; alimentação bivolt, 127/220 V; frequência de 50/60 Hz; cabo de alimentação com comprimento mínimo de 1,80 m; chassi metálico com pintura eletrostática na cor preta; cabo e plugue normatizados; tomadas polarizadas em conformidade com a ABNT NBR 5410 (Associação Brasileira de Normas Técnicas - Instalações elétricas de baixa tensão); corrente nominal mínima de 10 A; adequada para alimentação e organização de equipamentos de áudio e sonorização instalados em rack. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "3,00",
-              "valor_referencia": "127,80"
-            },
-            {
-              "numero": "15",
-              "especificacao": "SUPORTE PARA RACK DE SOM - 40 CM, ATÉ 50 KG:suporte para rack de som, com comprimento aproximado de 40 cm, capacidade de suporte de carga de até 50 kg, estrutura resistente e adequada para instalação e sustentação de racks e equipamentos de áudio e sonorização. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "2,00",
-              "valor_referencia": "81,61"
-            },
-            {
-              "numero": "16",
-              "especificacao": "TRANSFORMADOR DE LINHA 210 V - 15 W - FATTO:transformador de linha para sistemas de sonorização, com tensão de linha de 210 V e potência nominal de 15 W, destinado à adaptação e distribuição do sinal de áudio em sistemas compatíveis, adequado para instalação em caixas acústicas e arandelas. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "60,00",
-              "valor_referencia": "51,45"
-            },
-            {
-              "numero": "17",
-              "especificacao": "TRANSFORMADOR TRONCO DE 70 V A 210 V - 150 W - FATTO:transformador tronco para sistemas de som ambiente, com potência nominal de 150 W, destinado à utilização com amplificadores de até 150 W e indicado para sistemas de sonorização ambiente em supermercados, lojas e estabelecimentos similares; compatível com linhas de 70 V, 120 V e 210 V; potência nominal de 150 W. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "UNID",
-              "quantidade": "8,00",
-              "valor_referencia": "221,00"
-            }
-          ]
-        },
-        {
-          "numero": "2",
-          "titulo": "LOTE II - SERVIÇOS DE INSTALAÇÃO",
-          "fase": "RECEPÇÃO DE PROPOSTAS",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "Conforme aviso e TR",
-          "garantia": "Conforme aviso e TR",
-          "valor_referencia": "10.160,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 3,
-          "itens": [
-            {
-              "numero": "18",
-              "especificacao": "MONTAGEM DO TRANSFORMADOR EM CAIXA OU ARANDELA:serviço de montagem e instalação de transformador de áudio em caixas acústicas ou arandelas, incluindo fixação, conexão dos terminais, organização da fiação, testes de funcionamento e ajustes necessários para garantir o correto funcionamento do sistema de sonorização. EXCLUSIVO PARA ME/EPP",
-              "unidade": "SERV",
-              "quantidade": "60,00",
-              "valor_referencia": "7,50"
-            },
-            {
-              "numero": "19",
-              "especificacao": "MONTAGEM DE RACK:serviço de montagem e organização de rack para sistema de sonorização, incluindo instalação e fixação dos equipamentos, organização e identificação dos cabos, conexão dos componentes, testes de funcionamento e ajustes necessários para o correto funcionamento do sistema. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "SERV",
-              "quantidade": "2,00",
-              "valor_referencia": "150,00"
-            },
-            {
-              "numero": "20",
-              "especificacao": "INSTALAÇÃO GERAL DO SISTEMA DE SONORIZAÇÃO:serviço de instalação, interligação e configuração dos equipamentos e componentes do sistema de sonorização do terminal rodoviário e do Aeroporto Municipal, incluindo instalação de caixas acústicas, amplificadores, cabos, conectores, microfones, filtros, transformadores e demais componentes, lançamento, organização e fixação da fiação, conexões elétricas e de áudio, testes de funcionamento, regulagem dos equipamentos, ajustes de níveis e equalização, verificação da distribuição e qualidade do sinal de áudio e demais procedimentos necessários ao pleno funcionamento do sistema, excetuando-se os serviços de montagem e instalação de transformadores em caixas acústicas, previstos em item específico deste objeto. As instalações deverão ser realizadas no Terminal Rodoviário e no Aeroporto Municipal 9 de Maio, ambos localizados no Município de Teixeira de Freitas/BA, conforme as respectivas plantas, juntadas ao processo. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "SERV",
-              "quantidade": "2,00",
-              "valor_referencia": "4.705,00"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-210-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "710 / 2026",
@@ -328035,26 +327402,360 @@
       ]
     },
     {
-      "id": "PE-141-2026",
+      "id": "2-DLE-122-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "801/2026",
+      "numero_adm": "1115-2026",
+      "modalidade": "DISPENSA ELETRÔNICA",
+      "situacao": "FRACASSADO",
+      "condutor": "ISAQUE SILVA DOS SANTOS",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "27/11/2026 08:56",
+      "inicio_recepcao": "27/11/2026 09:00",
+      "fim_recepcao": "03/12/2026 07:15",
+      "inicio_disputa": "03/12/2026 07:30",
+      "objeto": "Contratação de empresa especializada para o fornecimento de equipamentos e materiais de sonorização, com prestação de serviços de instalação, a fim de atender às necessidades da Secretaria Municipal de Administração, conforme o Aviso de Contratação Direta, o Termo de Referência e seus anexos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DycjYTeVYH3Cty0jflGxWExxLOhCbJ87RAaafN_GZtAHs7W0GXYmq63BvU1FKgsbhOa6_7VFZZRvDEHhCf6EKfOqRu5ttiC88gd801GLkiNk%3D",
+      "total_lotes": 2,
+      "total_itens": 20,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "LOTE I - EQUIPAMENTOS E MATERIAIS DE SONORIZAÇÃO",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "Conforme aviso e TR",
+          "garantia": "Conforme aviso e TR",
+          "valor_referencia": "28.871,44",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 17,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "AMPLIFICADOR PRO 1600X - 400 W RMS - 2 CANAIS:potência máxima total de 400 W RMS em 4 ohms; potência máxima de 200 W RMS por canal em 4 ohms; 2 entradas INPUT CHA e CHB, com conectores P10; 4 saídas OUTPUT CHA e CHB, com conectores P10; 2 saídas SEND, com conectores P10; proteção por LED OVERLOAD e contra curto-circuito; função CLIP; fusível de 4 A; sistema de ventilação; consumo total de 560 W; capacitância da fonte de 10.800 µF; resposta de frequência de 10 Hz a 30 kHz; impedância de entrada de 10 kO, com faixa de frequência de 10 Hz a 10 kHz; alimentação de 127/220 V; dimensões aproximadas de 485 × 90 × 370 mm (A × L × P); peso aproximado de 8,16 kg. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "2,00",
+              "valor_referencia": "1.388,55"
+            },
+            {
+              "numero": "2",
+              "especificacao": "AMPLIFICADOR PWM 1600FM - 400 W RMS - 2 CANAIS:módulo Media Player com tela LCD de 2 polegadas, rádio FM com 18 posições de memória, entrada USB (pendrive), controle remoto e função Change Folder; potência máxima total, sem distorção, de 400 W RMS, sendo 200 200 W RMS em 4 ohms; 1 entrada para microfone MIC1 com função MIC PRIORITY (M.P.) e C.V.I.; 2 entradas para microfones MIC2 e MIC3 com conectores P10 (C.V.I.); 2 entradas auxiliares IN com conectores P10 (canais L/R); 2 entradas auxiliares A1 e A2 com conectores RCA estéreo (S.A.) e C.V.I.; 2 saídas SEND com conectores P10; 1 saída auxiliar LINE OUT com 2 conectores RCA estéreo; 2 saídas OUTPUT A e OUTPUT B, com 2 conectores P10 cada e C.V.I.; compatibilidade com 2 caixas de 8 ohms e 100 W RMS por canal ou 1 caixa de 4 ohms e 200 W RMS por canal; equalizador de 3 bandas: LOW, MID e HIGH; consumo total à potência máxima de 560 W RMS; proteção para alto-falantes, fusível e sistema OVERLOAD para proteção contra sobrecarga e curto-circuito; alimentação de 127/220 V; dimensões aproximadas de 485 × 90 × 370 mm (A × L × P); peso aproximado de 7,8 kg. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "2,00",
+              "valor_referencia": "1.771,00"
+            },
+            {
+              "numero": "3",
+              "especificacao": "CABO DE ÁUDIO BLINDADO PHILIPS 2 × 0,20 MM2:cabo para uso geral em instalações eletroeletrônicas e interligações em equipamentos de áudio, com 2 condutores de 0,20 mm² e blindagem. Vendido por metro. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "M",
+              "quantidade": "40,00",
+              "valor_referencia": "5,71"
+            },
+            {
+              "numero": "4",
+              "especificacao": "CABO P2 RCA 5 M - MONTAT:cabo para conexão de computador (PC) ao rack de áudio, com comprimento mínimo de 5 metros, equipado com conectores P2 e RCA, destinado à transmissão de sinal de áudio estéreo, compatível com equipamentos de sonorização e sistemas de áudio, com revestimento e construção adequados para uso em instalações internas. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "3,00",
+              "valor_referencia": "24,52"
+            },
+            {
+              "numero": "5",
+              "especificacao": "CAIXA ACÚSTICA F60 (PRETA) - 60 W RMS:caixa acústica para sistemas de sonorização, com potência RMS total de 60 W; alto-falante de 4 polegadas; tweeter Mylar de 1 polegada; sensibilidade de 92 dB; potência musical de 120 W; impedância de 8 ohms ou com transformadores; resposta de frequência de 80 Hz a 20 kHz; suporte de fixação; dimensões aproximadas de 140 × 120 × 210 mm (A × L × P); peso aproximado de 1,2 kg. EXCLUSIVO PARA ME/EPP",
+              "unidade": "UNID",
+              "quantidade": "60,00",
+              "valor_referencia": "202,25"
+            },
+            {
+              "numero": "6",
+              "especificacao": "CAPACITOR - 2.200 UF, 25 V:capacitor eletrolítico, com capacitância nominal de 2.200 UF e tensão de trabalho de 25 V, destinado à utilização em circuitos e equipamentos eletroeletrônicos compatíveis com suas especificações. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "8,00",
+              "valor_referencia": "3,93"
+            },
+            {
+              "numero": "7",
+              "especificacao": "FILTRO PARA MICROFONE: isolador de áudio e filtro de ruído para sistemas de sonorização, destinado à redução e eliminação de zumbidos, ruídos e interferências no sinal de áudio, especialmente aqueles decorrentes de loop de aterramento; faixa de resposta de frequência de aproximadamente 20 Hz a 50 kHz; conexão para sinal de áudio auxiliar, compatível com microfones, mesas de som, interfaces de áudio, amplificadores, instrumentos musicais e demais equipamentos de áudio compatíveis; estrutura compacta e resistente, com gabinete em liga de alumínio ou material equivalente; dispositivo passivo, de fácil instalação, adequado para utilização em sistemas de sonorização, estúdios e",
+              "unidade": "UNID",
+              "quantidade": "4,00",
+              "valor_referencia": "138,98"
+            },
+            {
+              "numero": "8",
+              "especificacao": "FIO BICOLOR PARA SOM 2 × 1 MM2 - PRETO/VERMELHO:fio paralelo bicolor para sistemas de som, com 2 condutores, seção nominal de 1 mm2, equivalente a aproximadamente 0,458 mm de diâmetro e bitola 16 AWG, nas cores preto e vermelho, destinado à conexão de alto-falantes e equipamentos de áudio. Fornecido em rolo, com comprimento mínimo de 1 metro. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "M",
+              "quantidade": "1.200,00",
+              "valor_referencia": "1,82"
+            },
+            {
+              "numero": "9",
+              "especificacao": "MICROFONE DING DONG F-AUDIO - GS20:microfone com método de conversão de energia capacitivo; resposta de frequência de 60 Hz a 16 kHz; padrão de captação cardioide (em forma de coração); impedância de saída de 200 O; sensibilidade de -42 dB ± 2 dB; alimentação por 2 pilhas, com tensão de 1,5 V em corrente contínua (DC). EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "3,00",
+              "valor_referencia": "246,11"
+            },
+            {
+              "numero": "10",
+              "especificacao": "PLUG P10 - MONO, METÁLICO, COM MOLA:plugue P10 mono, com corpo metálico e mola de proteção do cabo, destinado à conexão de microfones, instrumentos musicais, caixas acústicas, amplificadores e demais equipamentos de áudio compatíveis, com construção resistente e adequada para uso em sistemas de sonorização. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "10,00",
+              "valor_referencia": "8,86"
+            },
+            {
+              "numero": "11",
+              "especificacao": "POTENCIÔMETRO DE FIO:potenciômetro de fio, acompanhado de knob, destinado ao controle e ajuste de volume, intensidade ou demais parâmetros elétricos em equipamentos de áudio e sistemas de sonorização compatíveis; potência nominal de 4 W; resistência mínima de 1K (1.000 ohms). EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "2,00",
+              "valor_referencia": "28,22"
+            },
+            {
+              "numero": "12",
+              "especificacao": "PROTETOR DE SURTO:dispositivo de proteção contra surtos elétricos, destinado à proteção de equipamentos e sistemas de sonorização contra picos e transientes de tensão na rede elétrica; tensão de operação de 127/220 V em corrente alternada (Vca), com alimentação bivolt; dimensões aproximadas de 5,6 × 6,6 × 7,0 cm; compatível com equipamentos e sistemas elétricos de sonorização. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "2,00",
+              "valor_referencia": "41,25"
+            },
+            {
+              "numero": "13",
+              "especificacao": "RACK 5U PARA SOM - 470 MM:rack para acomodação e organização de equipamentos de áudio e sonorização, com capacidade de 5U (unidades de rack), estrutura adequada para instalação e fixação dos equipamentos. Dimensões aproximadas: profundidade de 470 mm, largura de 48,36 cm e altura de 28 cm. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "3,00",
+              "valor_referencia": "325,51"
+            },
+            {
+              "numero": "14",
+              "especificacao": "RÉGUA DE ENERGIA 6 TOMADAS PARA RACK 19:régua de energia para instalação em rack padrão 19 polegadas, com 6 tomadas; alimentação bivolt, 127/220 V; frequência de 50/60 Hz; cabo de alimentação com comprimento mínimo de 1,80 m; chassi metálico com pintura eletrostática na cor preta; cabo e plugue normatizados; tomadas polarizadas em conformidade com a ABNT NBR 5410 (Associação Brasileira de Normas Técnicas - Instalações elétricas de baixa tensão); corrente nominal mínima de 10 A; adequada para alimentação e organização de equipamentos de áudio e sonorização instalados em rack. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "3,00",
+              "valor_referencia": "127,80"
+            },
+            {
+              "numero": "15",
+              "especificacao": "SUPORTE PARA RACK DE SOM - 40 CM, ATÉ 50 KG:suporte para rack de som, com comprimento aproximado de 40 cm, capacidade de suporte de carga de até 50 kg, estrutura resistente e adequada para instalação e sustentação de racks e equipamentos de áudio e sonorização. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "2,00",
+              "valor_referencia": "81,61"
+            },
+            {
+              "numero": "16",
+              "especificacao": "TRANSFORMADOR DE LINHA 210 V - 15 W - FATTO:transformador de linha para sistemas de sonorização, com tensão de linha de 210 V e potência nominal de 15 W, destinado à adaptação e distribuição do sinal de áudio em sistemas compatíveis, adequado para instalação em caixas acústicas e arandelas. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "60,00",
+              "valor_referencia": "51,45"
+            },
+            {
+              "numero": "17",
+              "especificacao": "TRANSFORMADOR TRONCO DE 70 V A 210 V - 150 W - FATTO:transformador tronco para sistemas de som ambiente, com potência nominal de 150 W, destinado à utilização com amplificadores de até 150 W e indicado para sistemas de sonorização ambiente em supermercados, lojas e estabelecimentos similares; compatível com linhas de 70 V, 120 V e 210 V; potência nominal de 150 W. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "UNID",
+              "quantidade": "8,00",
+              "valor_referencia": "221,00"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "LOTE II - SERVIÇOS DE INSTALAÇÃO",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "Conforme aviso e TR",
+          "garantia": "Conforme aviso e TR",
+          "valor_referencia": "10.160,00",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 3,
+          "itens": [
+            {
+              "numero": "18",
+              "especificacao": "MONTAGEM DO TRANSFORMADOR EM CAIXA OU ARANDELA:serviço de montagem e instalação de transformador de áudio em caixas acústicas ou arandelas, incluindo fixação, conexão dos terminais, organização da fiação, testes de funcionamento e ajustes necessários para garantir o correto funcionamento do sistema de sonorização. EXCLUSIVO PARA ME/EPP",
+              "unidade": "SERV",
+              "quantidade": "60,00",
+              "valor_referencia": "7,50"
+            },
+            {
+              "numero": "19",
+              "especificacao": "MONTAGEM DE RACK:serviço de montagem e organização de rack para sistema de sonorização, incluindo instalação e fixação dos equipamentos, organização e identificação dos cabos, conexão dos componentes, testes de funcionamento e ajustes necessários para o correto funcionamento do sistema. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "SERV",
+              "quantidade": "2,00",
+              "valor_referencia": "150,00"
+            },
+            {
+              "numero": "20",
+              "especificacao": "INSTALAÇÃO GERAL DO SISTEMA DE SONORIZAÇÃO:serviço de instalação, interligação e configuração dos equipamentos e componentes do sistema de sonorização do terminal rodoviário e do Aeroporto Municipal, incluindo instalação de caixas acústicas, amplificadores, cabos, conectores, microfones, filtros, transformadores e demais componentes, lançamento, organização e fixação da fiação, conexões elétricas e de áudio, testes de funcionamento, regulagem dos equipamentos, ajustes de níveis e equalização, verificação da distribuição e qualidade do sinal de áudio e demais procedimentos necessários ao pleno funcionamento do sistema, excetuando-se os serviços de montagem e instalação de transformadores em caixas acústicas, previstos em item específico deste objeto. As instalações deverão ser realizadas no Terminal Rodoviário e no Aeroporto Municipal 9 de Maio, ambos localizados no Município de Teixeira de Freitas/BA, conforme as respectivas plantas, juntadas ao processo. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "SERV",
+              "quantidade": "2,00",
+              "valor_referencia": "4.705,00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-190-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1134 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "HABILITAÇÃO",
+      "condutor": "SERGIO CARNEIRO CAVALCANTI DE AZEVEDO",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO PARCELADA",
+      "publicacao": "06/11/2026 14:00",
+      "inicio_recepcao": "10/11/2026 08:00",
+      "fim_recepcao": "23/11/2026 08:15",
+      "inicio_disputa": "23/11/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de Tubos em Polietileno de Alta Densidade (PEAD) e pasta lubrificante,  a fim de atender as demandas da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DOMUj%2F54by_LaPJzdhCxenbRovATWGrrVJcVRuIaVHVl9Xn2VWvMEBp7G6QWgO5hXgYMysRXFXc2Tc5DzRWrkzvGx2Qlk8cLtXwRO2oAZ_xQ%3D",
+      "total_lotes": 5,
+      "total_itens": 5,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "9900516415 TUBO PEAD DN 600 MM:tubo extrudado em PEAD (polietileno de alta densidade), de parede dupla, com superfície interna lisa e externa corrugada, união por sistema ponta e bolsa, fornecido em barras de 6 metros de comprimento. Cor preta, com pigmen",
+          "fase": "EM ADJUDICAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "2.021.728,00",
+          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
+          "melhor_oferta": "2.000.000,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516415 TUBO PEAD DN 600 MM:tubo extrudado em PEAD (polietileno de alta densidade), de parede dupla, com superfície interna lisa e externa corrugada, união por sistema ponta e bolsa, fornecido em barras de 6 metros de comprimento. Cor preta, com pigmentação em negro de fumo, diâmetro nominal DN/DI 600 mm, baseado no diâmetro interno, classe de rigidez SN4, destinado a sistemas de drenagem e condução de águas pluviais, em conformidade com a Norma DNIT 094/2014",
+              "unidade": "Und.",
+              "quantidade": "800,00",
+              "valor_referencia": "2.527,16"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetr",
+          "fase": "EM ADJUDICAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "1.885.297,80",
+          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
+          "melhor_oferta": "1.699.998,40",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 800 MM (baseado no diâmetro interno), classe de rigidez SN4, conforme norma DNIT 094/2014",
+              "unidade": "Und.",
+              "quantidade": "380,00",
+              "valor_referencia": "4.961,31"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetr",
+          "fase": "EM ADJUDICAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "1.885.297,80",
+          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
+          "melhor_oferta": "1.699.998,40",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516416 TUBO PEAD 800 MM:tubo extrudado, de parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6 M de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 800 MM (baseado no diâmetro interno), classe de rigidez SN4, conforme norma DNIT 094/2014",
+              "unidade": "Und.",
+              "quantidade": "380,00",
+              "valor_referencia": "4.961,31"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "9900516435 TUBO PEAD 1050-1000MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâmet",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "1.426.020,00",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516435 TUBO PEAD 1050-1000MM:tubo extrudado, parede dupla em PEAD (polietileno de alta densidade), com união ponta e bolsa, liso internamente e corrugado externamente, em barras de 6m de comprimento, cor preta, pigmentada com negro de fumo, com diâmetro nominal DN/DI 1050-1000mm (baseado no diâmetro interno), classe de rigidez sn4, conforme norma DNIT 094/2014",
+              "unidade": "Und.",
+              "quantidade": "250,00",
+              "valor_referencia": "5.704,08"
+            }
+          ]
+        },
+        {
+          "numero": "5",
+          "titulo": "9900516437 PASTA LUBRIFICANTE:para encaixe e montagem de tubos e conexões com junta elástica compatível com o material da tubulação e os anéis de vedação. Fornecido em balde com 2,4kg",
+          "fase": "EM ADJUDICAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "42.273,00",
+          "vencedor": "ALC TUBOS E CONEXÕES LTDA",
+          "melhor_oferta": "30.000,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516437 PASTA LUBRIFICANTE:para encaixe e montagem de tubos e conexões com junta elástica compatível com o material da tubulação e os anéis de vedação. Fornecido em balde com 2,4kg",
+              "unidade": "Und.",
+              "quantidade": "300,00",
+              "valor_referencia": "140,91"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-185-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1028 / 2026",
       "modalidade": "PREGÃO ELETRÔNICO",
       "situacao": "HABILITAÇÃO",
       "condutor": "JONATAS DA SILVA SOUSA",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "22/09/2026 09:06",
-      "inicio_recepcao": "13/10/2026 08:00",
-      "fim_recepcao": "27/10/2026 10:15",
-      "inicio_disputa": "27/10/2026 10:30",
-      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO VEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D8ikDUit8ybVWDh%2FeAKfXL2hXqp9tuDpzAtviEzWV_U_23P2PT0ixlDrNgYMR0Gl_7ByQ1K_X4hdlKMHzy6LAQWtys2E49MFP3xgsC0_NsRQ%3D",
+      "tipo_contrato": "REGISTRO DE PREÇO",
+      "publicacao": "28/10/2026 09:37",
+      "inicio_recepcao": "30/10/2026 08:00",
+      "fim_recepcao": "12/11/2026 08:15",
+      "inicio_disputa": "12/11/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de gêneros alimentícios do tipo frios, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DubRx1pqdcHL1mCsrHtKwJa9_4FBVvsaNcBKmJ9hS7S9_q4VHMqDwB874UVNpCx2QczWnONjmADLIbDeWqZJR7jL2TVH%2Ff5o1d1HMwoovVy0%3D",
       "total_lotes": 1,
-      "total_itens": 1,
+      "total_itens": 16,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "Rastreamento e monitoramento veicular",
+          "titulo": "FRIOS",
           "fase": "HABILITAÇÃO",
           "tipo": "GLOBAL",
           "quantidade": "1",
@@ -328062,15 +327763,314 @@
           "exclusivo_me": "NÃO",
           "local_entrega": "CONFORME EDITAL",
           "garantia": "CONFORME EDITAL",
-          "valor_referencia": "201.548,16",
-          "vencedor": "TORKYS SISTEMAS E EQUIPAMENTOS LTDA ME",
-          "melhor_oferta": "55.408,32",
+          "valor_referencia": "962.830,00",
+          "vencedor": "FH SUZARTE COMERCIO ALIMENTICIOS, PAPELARIA HIGIENE PESSOAL LTDA",
+          "melhor_oferta": "958.590,00",
+          "total_itens": 16,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516360 BEBIDA LÁCTEA:Com iogurte e polpa de frutas; elaborado a partir do leite reconstituído de soro de leite, açúcar, polpa de fruta; composto de estabilizante, acidulante, conservante; aromatizante, corante, espessante; sabor de morango; conservação ambiente entre 1 a 10 graus centígrados; validade mínima de 24 dias a contar da data da entrega; acondicionado em saco plástico de polietileno (sachê) de 150g, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgão competentes.",
+              "unidade": "Und.",
+              "quantidade": "1.250,00",
+              "valor_referencia": "5,10"
+            },
+            {
+              "numero": "2",
+              "especificacao": "9900516361 IOGURTE DIET:170g, leite desnatado preparado com pedaços de morango (maltodextrina, morango, amido modificado, aromatizante, corantes, espessante, goma xantana, conservador sorbato de potássio, acidulante, ácido lático), fermento lácteo, espessantes gelatina e goma guar, e edulcorante sucralose. Não contem Glúten",
+              "unidade": "Und.",
+              "quantidade": "3.000,00",
+              "valor_referencia": "4,96"
+            },
+            {
+              "numero": "3",
+              "especificacao": "9900516362 IOGURTE NATURAL SABOR AMEIXA:rico emnutrientes, embalagem com no mínimo 1.000 ml, contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "3.000,00",
+              "valor_referencia": "12,01"
+            },
+            {
+              "numero": "4",
+              "especificacao": "9900516363 IOGURTE SABOR COCO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "3.500,00",
+              "valor_referencia": "11,48"
+            },
+            {
+              "numero": "5",
+              "especificacao": "9900516364 IOGURTE SABOR MORANGO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "5.500,00",
+              "valor_referencia": "11,97"
+            },
+            {
+              "numero": "6",
+              "especificacao": "9900516365 MANTEIGA ANIMAL, COM SAL:de primeira,acondicionado em embalagem contendo 500 g. Contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "4.500,00",
+              "valor_referencia": "27,60"
+            },
+            {
+              "numero": "7",
+              "especificacao": "9900516366 MORTADELA FATIADA:elaborada com matéria prima selecionada, dentro dos padrões de higiene e qualidade, embalagem contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "KG",
+              "quantidade": "1.200,00",
+              "valor_referencia": "15,90"
+            },
+            {
+              "numero": "8",
+              "especificacao": "9900516367 PICOLÉ DE FRUTAS A BASE DEÁGUA:embalagem de no mínimo 50g, Contendo as informações como: identificação do produto, marca do fabricante, tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade, normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "8.000,00",
+              "valor_referencia": "3,90"
+            },
+            {
+              "numero": "9",
+              "especificacao": "9900516368 POLPA DE FRUTA SABOR GOIABA:embalagem:com 500 ml, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "9.500,00",
+              "valor_referencia": "11,86"
+            },
+            {
+              "numero": "10",
+              "especificacao": "9900516369 POLPA DE FRUTA SABOR GRAVIOLA:embalagem plástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "6.500,00",
+              "valor_referencia": "12,13"
+            },
+            {
+              "numero": "11",
+              "especificacao": "9900516370 POLPA DE FRUTA SABOR MANGA:embalagemplástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "9.500,00",
+              "valor_referencia": "10,92"
+            },
+            {
+              "numero": "12",
+              "especificacao": "9900516371 POLPA DE FRUTA SABORMARACUJÁ:embalagem plástica com 500 ml, contendo dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "4.500,00",
+              "valor_referencia": "13,00"
+            },
+            {
+              "numero": "13",
+              "especificacao": "9900516372 POLPA DE FRUTA SABOR ACEROLA:embalagemplástica contendo 1kg, com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "4.800,00",
+              "valor_referencia": "11,40"
+            },
+            {
+              "numero": "14",
+              "especificacao": "9900516373 PRESUNTO:de carne de boi fatiado. Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes",
+              "unidade": "KG",
+              "quantidade": "1.500,00",
+              "valor_referencia": "27,31"
+            },
+            {
+              "numero": "15",
+              "especificacao": "9900516374 QUEIJO, TIPO MUSSARELA,FATIADO:Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "4.000,00",
+              "valor_referencia": "37,20"
+            },
+            {
+              "numero": "16",
+              "especificacao": "9900516375 SORVETE:diversos sabores, embalagem de 2 litros, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes. tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade.",
+              "unidade": "Und.",
+              "quantidade": "1.000,00",
+              "valor_referencia": "26,81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4-DLE-104-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "947/2026",
+      "modalidade": "DISPENSA ELETRÔNICA",
+      "situacao": "HABILITAÇÃO",
+      "condutor": "ISAQUE SILVA DOS SANTOS",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "27/10/2026 09:56",
+      "inicio_recepcao": "27/10/2026 10:00",
+      "fim_recepcao": "04/11/2026 08:15",
+      "inicio_disputa": "04/11/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de [URNAS PARA SUGESTÕES, RECLAMAÇÕES E ELOGIOS], a fim de atender as necessidades da Secretaria Municipal de Educação.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DL1pz1SkF22lYtbj%2FCMSwipaihvmiu38_cD26xXOqAwHaxknDFlIlFF0eUnQDgM2PvE3ijxABTU84in_gwFjMiiT5sQkWGlbZj%2FAvTBG_Suc%3D",
+      "total_lotes": 1,
+      "total_itens": 1,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "Urna para sugestões, reclamações e elogios",
+          "fase": "HABILITAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "14.211,00",
+          "vencedor": "VELOX SERVICOS E COMERCIO LTDA",
+          "melhor_oferta": "14.211,00",
           "total_itens": 1,
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinados à gestão da frota de frota, por meio de sistema informatizado em plataforma web e aplicativo móvel, com monitoramento em tempo real, dos deslocamentos, paradas, velocidades, eventos e demais informações operacionais da frota, emissão de relatórios gerenciais e transmissão de dados por tecnologia GPS/GSM/GPRS ou superior, contemplando o fornecimento, em regime de comodato, dos equipamentos rastreadores, acessórios e demais componentes necessários ao pleno funcionamento da solução, incluindo conectividade de dados, instalação, configuração, ativação, manutenção preventiva e corretiva, substituição de equipamentos quando necessária, disponibilização de sistema web para até 5 usuários simultâneos, suporte técnico e garantia de funcionamento durante toda a vigência contratual.",
-              "unidade": "SERV",
+              "especificacao": "6008911123 Urna para sugestões, reclamações e elogios:emplástico ABS fosco ou plotado (não transparente), cor azul royalou branco, dimensões mínimas: 30x20x40 cm (AxLxP), comfenda superior de 20x1 cm, tampa com chave para lacraçãosegura, base antiderrapante, resistente a impactos, capacidadepara 500 papéis A5, conforme NBR 14724 ou similar.",
+              "unidade": "UN",
+              "quantidade": "150,00",
+              "valor_referencia": "94,74"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5-DLE-106-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "902/2026",
+      "modalidade": "DISPENSA ELETRÔNICA",
+      "situacao": "HABILITAÇÃO",
+      "condutor": "ISAQUE SILVA DOS SANTOS",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO PARCELADA",
+      "publicacao": "07/10/2026 11:49",
+      "inicio_recepcao": "07/10/2026 11:50",
+      "fim_recepcao": "14/10/2026 08:15",
+      "inicio_disputa": "14/10/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de MATERIAIS E EQUIPAMENTOS PARA A PADARIA COMUNITÁRIA (material de consumo) e (material permanente), a fim de atender as necessidades da Secretaria Municipal de Promoção Social",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DZu2uxKLKTPsGA26pydptJx5veInbRVTT1%2FIa44OiPdyuLLMCWjyIruYkkJE_VWEQi3ibVRWSo3O1%2FPJtoULs7SmtECjy2xW%2FuDNF4UoJcZg%3D",
+      "total_lotes": 3,
+      "total_itens": 5,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "Saco plástico flexível personalizado para pães: medindo aproximadamente 40 x 60 cm",
+          "fase": "HABILITAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "37.765,00",
+          "vencedor": "SUPORTE PRODUTOS HOSPITALARES LTDA",
+          "melhor_oferta": "37.765,00",
+          "total_itens": 3,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516171 Saco plástico flexível personalizado parapães:medindo aproximadamente 25 x 35 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,05 mm a 0,06 mm (50a 60 micras), garantindo resistência mecânica ao transporte euniformidade na aplicação da identidade visual. As embalagensdeverão ser fornecidas com personalização em impressão emflexografia de alta resolução, utilizando tintas estritamenteatóxicas e sem odor residual. O layout/arte em vetor seráfornecido pela Administração Pública após a homologação,contendo no mínimo a identidade visual oficial da PrefeituraMunicipal de Teixeira de Freitas, brasão institucional e demaisinformações do projeto 'Padaria Escola' definidas pelaSecretaria competente.",
+              "unidade": "KG",
+              "quantidade": "300,00",
+              "valor_referencia": "41,55"
+            },
+            {
+              "numero": "2",
+              "especificacao": "9900516173 Saco plástico flexível personalizado parapães:medindo aproximadamente 30 x 45 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,06 mm (60 micras),garantindo resistência mecânica ao transporte e uniformidade naaplicação da identidade visual. As embalagens deverão serfornecidas com personalização em impressão em flexografia dealta resolução, utilizando tintas estritamente atóxicas e sem odorresidual. O layout/arte em vetor será fornecido pelaAdministração Pública após a homologação, contendo nomínimo a identidade visual oficial da Prefeitura Municipal deTeixeira de Freitas, brasão institucional e demais informaçõesdo projeto 'Padaria Escola' definidas pela Secretariacompetente.",
+              "unidade": "KG",
+              "quantidade": "500,00",
+              "valor_referencia": "38,00"
+            },
+            {
+              "numero": "3",
+              "especificacao": "9900516174 Saco plástico flexível personalizado parapães:medindo aproximadamente 40 x 60 cm, confeccionado emPolipropileno (PP) ou Polietileno de Baixa Densidade (PEBD),100% virgem, transparente e inteiramente atóxico (graualimentício), com espessura mínima de 0,075 (75 micras),garantindo resistência mecânica ao transporte e uniformidade naaplicação da identidade visual. As embalagens deverão serfornecidas com personalização em flexografia de alta resolução,utilizando tintas estritamente atóxicas e sem odor residual. Olayout/arte em vetor será fornecido pela Administração Públicaapós a homologação, contendo no mínimo a identidade visualoficial da Prefeitura Municipal de Teixeira de Freitas, brasãoinstitucional e demais informações do projeto 'Padaria Escola'definidas pela Secretaria competente.",
+              "unidade": "KG",
+              "quantidade": "150,00",
+              "valor_referencia": "42,00"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Seladora de Embalagens Plásticas Tipo Pedal Industrial (Sistema por Impulso)",
+          "fase": "HABILITAÇÃO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "3.603,72",
+          "vencedor": "AGRSOLUÇÕES INTEGRADAS LTDA",
+          "melhor_oferta": "3.188,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "5707611210 Seladora de Embalagens Plásticas Tipo PedalIndustrial (Sistema por Impulso):Comprimento de Solda (ÁreaÚtil): Mínimo de 40 cm (quarenta centímetros). Espessura daSolda: Mínimo de 3 mm a 5 mm. Garantindo uma vedaçãogrossa, hermética e resistente, que não se rompe com o pesodos pães durante o transporte. Tipo de Aquecimento: Sistemapor Impulso Eletrônico através de fita de Níquel Cromo(aquecimento instantâneo temporizado, com desligamentoautomático após a fusão do plástico). Controle de Temperatura:Painel com regulagem eletrônica de tempo de selagem(temporizador visual ou sonoro), permitindo o ajuste preciso paradiferentes espessuras de plástico (de 50 a 85 micras). EstruturaFísica: Chassi de pedestal confeccionado em chapa de açocarbono com pintura eletrostática epóxi anticorrosiva ou em açoinoxidável. Bancada/bandeja de apoio integrada com regulagemde altura, permitindo que o pacote de pães fique escorado deforma plana e nivelada durante a selagem. Acionamentomecânico via pedal ergonômico reforçado. Compatibilidade deMateriais: Própria para selagem de Polipropileno (PP),Polietileno (PEBD / PEAD) e plásticos aluminizados.",
+              "unidade": "UN",
+              "quantidade": "2,00",
+              "valor_referencia": "1.801,86"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Fecho Plástico Tipo Amarrilho com Alma Metálica Interna (Arame Encapado)",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "1.268,40",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516175 Fecho Plástico Tipo Amarrilho com Alma MetálicaInterna (Arame Encapado):Composição Externa: Revestimentoem Polietileno (PE) ou Policloreto de Vinila (PVC) 100% virgem.O acabamento deve ser totalmente liso e plano (formatoachatado), sem rebarbas plásticas. Composição Interna (Alma):Núcleo composto por um fio de arame metálico de aço carbonogalvanizado (recozido), extrafino e maleável. Dimensões:Formato: Pré-cortado em hastes individuais retas. Comprimento:8 cm a 10 cm (medida ideal para abraçar o topo dos sacos depanificação sem sobrar ou faltar material). Largura externa:Aproximadamente 4,0 mm. Espessura do Arame Interno: Entre0,40 mm e 0,45 mm. Cor: Branca (padrão institucional neutro).",
+              "unidade": "KG",
+              "quantidade": "30,00",
+              "valor_referencia": "42,28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-141-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "801 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "CANCELADO",
+      "condutor": "JONATAS DA SILVA SOUSA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "27/08/2026 17:04",
+      "inicio_recepcao": "31/08/2026 08:00",
+      "fim_recepcao": "18/09/2026 08:15",
+      "inicio_disputa": "18/09/2026 08:30",
+      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO\nVEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DwbL8zWGhBCnx2vLkpwJJZdbnL1bfV9xQyoKhmlJWw9c_5kR1JO03pnYgtaLWQWYcQz__GAWmUs1LWafrf6yAdSuaEq4xInIOPeG%2FZl3KRtc%3D",
+      "total_lotes": 1,
+      "total_itens": 1,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "MONITORAMENTO VEICULO",
+          "fase": "CANCELADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "201.548,16",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinadosà gestão da frota de frota, por meio de sistema informatizado emplataforma web e aplicativo móvel, com monitoramento emtempo real, dos deslocamentos, paradas, velocidades, eventos edemais informações operacionais da frota, emissão de relatóriosgerenciais e transmissão de dados por tecnologiaGPS/GSM/GPRS ou superior, contemplando o fornecimento, emregime de comodato, dos equipamentos rastreadores, acessóriose demais componentes necessários ao pleno funcionamento dasolução, incluindo conectividade de dados, instalação,configuração, ativação, manutenção preventiva e corretiva,substituição de equipamentos quando necessária,disponibilização de sistema web para até 5 usuários simultâneos,suporte técnico e garantia de funcionamento durante toda avigência contratual.",
+              "unidade": "SER",
               "quantidade": "264,00",
               "valor_referencia": "763,44"
             }
@@ -328083,29 +328083,29 @@
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "758/2025",
       "modalidade": "CREDENCIAMENTO",
-      "situacao": "SUSPENSO",
+      "situacao": "EM FINALIZAÇÃO",
       "condutor": "MAGDA DE SELES GUIMARÃES",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "03/06/2025 11:48",
+      "publicacao": "03/06/2025 16:35",
       "inicio_recepcao": "13/06/2025 08:00",
-      "fim_recepcao": "15/06/2026 00:00",
+      "fim_recepcao": "15/06/2026 08:00",
       "inicio_disputa": "",
-      "objeto": "Credenciamento de pessoa jurídica para PRESTAÇÃO DE SERVIÇOS\n MÉDICOS ESPECIALIZADOS EM ANÁLISE PATOLÓGICA para atender as demandas da\n Secretaria Municipal de Saúde.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DR8xRDDiqnKlmtYPrOmKOQN9YISDjJHuYAvu4ZPtoj0MGeLmxKM460b1mxRfYDSVJNBclnX_NJfGyg6Hhp21UYIHkStAuuY2STkT0VmourNU%3D",
-      "total_lotes": 9,
-      "total_itens": 9,
+      "objeto": "CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS ESPECIALIZADOS EM ANÁLISE PATOLÓGICA PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DU1XWUqa08mwHP3Xo1kNGM4myhgxXDEQ0E8uenKjgAViLzuQa4qoOzYSOtAVl6EUUmmO8NvEnCbrplg8yb2ivZiGFEpNkecHG1iZyg_e6338%3D",
+      "total_lotes": 6,
+      "total_itens": 6,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "33436 BIÓPSIA SIMPLES:BIÓPSIA SIMPLES",
-          "fase": "SUSPENSO",
+          "titulo": "33436 BIÓPSIA SIMPLES",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "",
-          "garantia": "",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "60,19",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328115,45 +328115,21 @@
               "numero": "1",
               "especificacao": "33436 BIÓPSIA SIMPLES:BIÓPSIA SIMPLES",
               "unidade": "SERV",
-              "quantidade": "1.875,00",
+              "quantidade": "2.500,00",
               "valor_referencia": "60,19"
             }
           ]
         },
         {
           "numero": "2",
-          "titulo": "909911235 BIOPSIA SIMPLES:BIÓPSIA SIMPLES. COTA DE 25% RESERVADA PARA  ME/EPP.",
-          "fase": "SUSPENSO",
+          "titulo": "9903311392 CITOLOGIA EM MEIO LIQUIDO",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
-          "valor_referencia": "60,19",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "909911235 BIOPSIA SIMPLES:BIÓPSIA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP.",
-              "unidade": "SERV",
-              "quantidade": "625,00",
-              "valor_referencia": "60,19"
-            }
-          ]
-        },
-        {
-          "numero": "3",
-          "titulo": "9903311392 CITOLOGIA EM MEIO LIQUIDO - BRONQUIO: CITOLOGIA EM MEIO LIQUIDO - BRONQUIO EXCLUSIVO PARA ME/EPP",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "62,25",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328161,7 +328137,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "CITOLOGIA EM MEIO LIQUIDO - BRONQUIO: CITOLOGIA EM MEIO LIQUIDO - BRONQUIO EXCLUSIVO PARA ME/EPP",
+              "especificacao": "9903311392 CITOLOGIA EM MEIO LIQUIDO - BRONQUIO:CITOLOGIA EM MEIO LIQUIDO - BRONQUIO.",
               "unidade": "SERV",
               "quantidade": "100,00",
               "valor_referencia": "62,25"
@@ -328169,15 +328145,15 @@
           ]
         },
         {
-          "numero": "4",
-          "titulo": "9903311373 COLORAÇÃO ESPECIAL:Marcação da biópsia por corantes especiais. EXCLUSIVO PARA ME/EPP",
-          "fase": "SUSPENSO",
+          "numero": "3",
+          "titulo": "9903311373 COLORAÇÃO ESPECIAL",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "33,65",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328185,7 +328161,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903311373 COLORAÇÃO ESPECIAL:Marcação da biópsia por corantes especiais. EXCLUSIVO PARA ME/EPP",
+              "especificacao": "9903311373 COLORAÇÃO ESPECIAL: Marcação da biópsia por corantes especiais.",
               "unidade": "SERV",
               "quantidade": "50,00",
               "valor_referencia": "33,65"
@@ -328193,15 +328169,15 @@
           ]
         },
         {
-          "numero": "5",
-          "titulo": "9903311378 CORE BYOPSY:CORE BYOPSY. EXCLUSIVO PARA ME/EPP",
-          "fase": "SUSPENSO",
+          "numero": "4",
+          "titulo": "9903311378 CORE BYOPSY",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "68,46",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328209,7 +328185,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903311378 CORE BYOPSY:CORE BYOPSY. EXCLUSIVO PARA ME/EPP",
+              "especificacao": "9903311378 CORE BYOPSY:CORE BYOPSY.",
               "unidade": "SERV",
               "quantidade": "100,00",
               "valor_referencia": "68,46"
@@ -328217,15 +328193,15 @@
           ]
         },
         {
-          "numero": "6",
-          "titulo": "33437 PEÇA CIRÚRGICA SIMPLES:PEÇA CIRÚRGICA SIMPLES",
-          "fase": "SUSPENSO",
+          "numero": "5",
+          "titulo": "33437 PEÇA CIRÚRGICA SIMPLES",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "",
-          "garantia": "",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "75,00",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328235,45 +328211,21 @@
               "numero": "1",
               "especificacao": "33437 PEÇA CIRÚRGICA SIMPLES:PEÇA CIRÚRGICA SIMPLES",
               "unidade": "SERV",
-              "quantidade": "1.875,00",
+              "quantidade": "2.500,00",
               "valor_referencia": "75,00"
             }
           ]
         },
         {
-          "numero": "7",
-          "titulo": "9909911236 PEÇA CIRURGICA SIMPLES:PEÇA CIRURGICA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
-          "valor_referencia": "75,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9909911236 PEÇA CIRURGICA SIMPLES:PEÇA CIRURGICA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP",
-              "unidade": "SERV",
-              "quantidade": "625,00",
-              "valor_referencia": "75,00"
-            }
-          ]
-        },
-        {
-          "numero": "8",
-          "titulo": "9903311384 PEÇA CIRÚRGICA COMPLEXA:PEÇA CIRÚRGICA COMPLEXA",
-          "fase": "SUSPENSO",
+          "numero": "6",
+          "titulo": "9903311384 PEÇA CIRÚRGICA COMPLEXA",
+          "fase": "HABILITAÇÃO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "",
-          "garantia": "",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
           "valor_referencia": "243,42",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328283,31 +328235,7 @@
               "numero": "1",
               "especificacao": "9903311384 PEÇA CIRÚRGICA COMPLEXA:PEÇA CIRÚRGICA COMPLEXA",
               "unidade": "UN",
-              "quantidade": "1.125,00",
-              "valor_referencia": "243,42"
-            }
-          ]
-        },
-        {
-          "numero": "9",
-          "titulo": "9909911237 PEÇA CIRURGICA COMPLEXA:PEÇA CIRURGICA COMPLEXA. COTA DE  25%  RESERVADA PARA ME/EPP.",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
-          "quantidade": "1",
-          "intervalo_minimo": "0,00",
-          "exclusivo_me": "SIM",
-          "local_entrega": "",
-          "garantia": "",
-          "valor_referencia": "243,42",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9909911237 PEÇA CIRURGICA COMPLEXA:PEÇA CIRURGICA COMPLEXA. COTA DE 25% RESERVADA PARA ME/EPP.",
-              "unidade": "SERV",
-              "quantidade": "375,00",
+              "quantidade": "1.500,00",
               "valor_referencia": "243,42"
             }
           ]
@@ -328319,38 +328247,38 @@
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "705/2024",
       "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "SUSPENSO",
-      "condutor": "VICTOR KINIDEL DETHLING",
+      "situacao": "HOMOLOGADO",
+      "condutor": "MAGDA DE SELES GUIMARÃES",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "15/05/2024 18:26",
-      "inicio_recepcao": "16/05/2024 08:00",
-      "fim_recepcao": "12/06/2024 09:45",
-      "inicio_disputa": "12/06/2024 10:00",
-      "objeto": "Contratação de instituição financeira para prestação de serviços bancários para centralização, gerenciamento e processamento de créditos da folha de pagamento dos servidores, a fim de atender as demandas da Prefeitura de Teixeira de Freitas, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D%2FcqRprg2LBY1SrIRpXuZNsvdFnfnrVdqiUmKd8T1rwfxaT5xWNK7naQ_%2FUifXUDAoOCixAKxQ5lwT9Nqr%2F2jWz7Q1OXhthSnv1w0GoLLfu0%3D",
+      "publicacao": "13/06/2024 18:49",
+      "inicio_recepcao": "14/06/2024 08:00",
+      "fim_recepcao": "10/07/2024 13:45",
+      "inicio_disputa": "10/07/2024 14:00",
+      "objeto": "O objeto da presente licitação é a contratação de INSTITUIÇÃO FINANCEIRA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES, a fim de atender as demandas da Secretaria Municipal de Administração, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DLOKrFxfiXn3ken8vKXk1wrDclUVDvVlZfvl7xb7EDu7zgwwlek%2FGjLXz0LgXhu5FXg7FA2StyDQNRUQTwmj0TOXjIhZvbCu97ujHPrwe8RQ%3D",
       "total_lotes": 1,
       "total_itens": 1,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "LOTE 01",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
+          "titulo": "SERVIÇOS BANCÁRIOS",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
           "quantidade": "1",
-          "intervalo_minimo": "100,00",
+          "intervalo_minimo": "0,01",
           "exclusivo_me": "NÃO",
           "local_entrega": "CONFORME EDITAL",
           "garantia": "CONFORME EDITAL",
           "valor_referencia": "6.052.150,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
+          "vencedor": "ITAÚ UNIBANCO S.A.",
+          "melhor_oferta": "6.053.000,00",
           "total_itens": 1,
           "itens": [
             {
               "numero": "1",
               "especificacao": "CONTRATAÇÃO DE INSTITUIÇÃO FINANCEIRA: ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS/BA.",
-              "unidade": "SERVIÇO",
+              "unidade": "UN",
               "quantidade": "1,00",
               "valor_referencia": "6.052.150,00"
             }
