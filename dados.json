@@ -2,9 +2,9 @@
   "metadata": {
     "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
     "total_processos": 987,
-    "total_lotes": 10779,
-    "total_itens": 18024,
-    "atualizado_em": "20261209_131941"
+    "total_lotes": 10782,
+    "total_itens": 18027,
+    "atualizado_em": "20261210_075713"
   },
   "processos": [
     {
@@ -321008,74 +321008,6 @@
       ]
     },
     {
-      "id": "PE-209-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1200 / 2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "RECEPÇÃO DE PROPOSTAS",
-      "condutor": "JONATAS DA SILVA SOUSA",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "26/11/2026 12:47",
-      "inicio_recepcao": "30/11/2026 08:00",
-      "fim_recepcao": "10/12/2026 08:15",
-      "inicio_disputa": "10/12/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de APARELHO DE ULTRASSONOGRAFIA (material permanente), a fim de atender as demandas da Secretaria Municipal de Saúde.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D_nBKuAfPxcuHqipqYXQvIFE4XRxU30T4zv7pTruXIA8seALtWftsCKoI_SNG2jkgVYHV1Dwr3AxGxGtX%2Fq3c7klhdqmOgyMGtwG%2FWBYvkDU%3D",
-      "total_lotes": 2,
-      "total_itens": 2,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "9906900062 APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLER COLORIDO. APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLERCOLORIDO::Aparelho de ultrassonografia digital de alto desempenho para diagnóstico por imagem, com Doppler colorido, D",
-          "fase": "RECEPÇÃO DE PROPOSTAS",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9906900062 APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLER COLORIDO. APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLERCOLORIDO::Aparelho de ultrassonografia digital de alto desempenho para diagnóstico por imagem, com Doppler colorido, Doppler pulsado, Doppler contínuo e Power Doppler, modos B e B/M, tecnologia de processamento digital de imagens e recursos avançados de otimização da qualidade diagnóstica, destinado às aplicações em cardiologia, ginecologia, mama, abdome, obstetrícia, musculoesquelético, urologia, pequenas partes e vascular, com as seguintes características mínimas:- Aparelho fixo, composto por unidade básica sobre rodas, com sistema de movimentação e travamento;- Monitor colorido de alta resolução, com tamanho mínimo de 19 polegadas, adequado à visualização diagnóstica, com resolução compatível com a qualidade de imagem do equipamento;- Painel de operação ergonômico, com comandos de fácil acesso, iluminação adequada e possibilidade de ajuste de posicionamento e altura, quando aplicável;- No mínimo 03 (três) conexões ativas para transdutores, com seleção eletrônica pelo painel de comando;- Sistema de processamento digital de imagens de alto desempenho, com capacidade de processamento compatível com exames de elevada complexidade, sem exigência de arquitetura específica de computador ou sistema operacional;- Recursos avançados de processamento e otimização de imagem, incluindo ajuste automático de parâmetros, harmônica tecidual, harmônica de pulso invertido, composição espacial de imagens, redução de ruídos e artefatos, zoom em tempo real e em imagem congelada;- Modos de imagem bidimensional (B), modo M, Doppler colorido, Doppler pulsado ou espectral, Doppler contínuo e Power Doppler, incluindo modo tríplex em tempo real, quando aplicável;- Recursos de visualização e processamento que permitam a obtenção de imagens de alta resolução, com boa definição de estruturas superficiais e profundas, adequado contraste e redução de artefatos;- Cine Loop com capacidade de armazenamento e revisão de sequências de imagens compatível com exames de alta complexidade;- Sistema de armazenamento interno de exames, com capacidade compatível com a rotina de utilização, permitindo arquivamento, revisão, realização de medidas, inserção de textos e anotações e exportação de imagens;- No mínimo 05 (cinco) portas ou interfaces USB, ou quantidade equivalente de conexões digitais que permi",
-              "unidade": "UND",
-              "quantidade": "1,00",
-              "valor_referencia": ""
-            }
-          ]
-        },
-        {
-          "numero": "2",
-          "titulo": "9906900063 ULTRASSOM PORTÁTIL COM DOPPLERCOLORIDO:Equipamento de ultrassonografia diagnóstica portátil, com processamento digital de imagens, monitor integrado de no mínimo 15 polegadas, bateria recarregável, armazenamento interno mínimo de 256 GB, conec",
-          "fase": "RECEPÇÃO DE PROPOSTAS",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9906900063 ULTRASSOM PORTÁTIL COM DOPPLERCOLORIDO:Equipamento de ultrassonografia diagnóstica portátil, com processamento digital de imagens, monitor integrado de no mínimo 15 polegadas, bateria recarregável, armazenamento interno mínimo de 256 GB, conectividade Wi-Fi e saída de vídeo HDMI ou equivalente. Deverá possuir modos de imagem B, M, Doppler colorido, Doppler de potência e Doppler espectral pulsado (PW), além de imagem harmônica, composição de imagem, zoom eletrônico, otimização automática de imagem e recursos de pós-processamento. Deverá permitir exames abdominais, obstétricos, ginecológicos, vasculares, musculoesqueléticos, urológicos e de pequenas partes, bem como aplicações cardiológicas mediante transdutor apropriado. Deverá ser compatível com transdutores eletrônicos convexos, lineares e setoriais (phased array), conforme as aplicações clínicas previstas, incluindo, no mínimo, 01 transdutor convexo e 01 transdutor linear. Deverá permitir o armazenamento, a revisão e a exportação de imagens e vídeos, a elaboração de relatórios e a comunicação conforme o padrão DICOM 3.0. Equipamento com bateria interna de autonomia mínima de 1 hora, peso máximo de 5 kg, fonte de alimentação bivolt automática, maleta ou solução equivalente para transporte, acessórios necessários ao funcionamento e manual em português. Deverá atender às normas técnicas e aos requisitos sanitários aplicáveis, possuir regularização vigente perante a ANVISA. Deverão ser fornecidos todos os componentes, softwares e licenças necessários aopleno funcionamento das funcionalidades especificadas.",
-              "unidade": "UND",
-              "quantidade": "2,00",
-              "valor_referencia": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-206-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "681 / 2026",
@@ -326016,155 +325948,6 @@
       ]
     },
     {
-      "id": "PE-185-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1028 / 2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "ADJUDICADO",
-      "condutor": "JONATAS DA SILVA SOUSA",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "REGISTRO DE PREÇO",
-      "publicacao": "28/10/2026 09:37",
-      "inicio_recepcao": "30/10/2026 08:00",
-      "fim_recepcao": "12/11/2026 08:15",
-      "inicio_disputa": "12/11/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de gêneros alimentícios do tipo frios, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Do5jqxjmvwRgWTyDYyBwFuypYxzQWswFZIrgnR%2FFNGpj1%2F3b8c0DV87H0HVx%2F2lQ%2FllQ3Rv2SElIYG62lcaCrlsTQNmkEievnDCN2OPzfX_M%3D",
-      "total_lotes": 1,
-      "total_itens": 16,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "FRIOS",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "962.830,00",
-          "vencedor": "FH SUZARTE COMERCIO ALIMENTICIOS, PAPELARIA HIGIENE PESSOAL LTDA",
-          "melhor_oferta": "958.590,00",
-          "total_itens": 16,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516360 BEBIDA LÁCTEA:Com iogurte e polpa de frutas; elaborado a partir do leite reconstituído de soro de leite, açúcar, polpa de fruta; composto de estabilizante, acidulante, conservante; aromatizante, corante, espessante; sabor de morango; conservação ambiente entre 1 a 10 graus centígrados; validade mínima de 24 dias a contar da data da entrega; acondicionado em saco plástico de polietileno (sachê) de 150g, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgão competentes.",
-              "unidade": "Und.",
-              "quantidade": "1.250,00",
-              "valor_referencia": "5,10"
-            },
-            {
-              "numero": "2",
-              "especificacao": "9900516361 IOGURTE DIET:170g, leite desnatado preparado com pedaços de morango (maltodextrina, morango, amido modificado, aromatizante, corantes, espessante, goma xantana, conservador sorbato de potássio, acidulante, ácido lático), fermento lácteo, espessantes gelatina e goma guar, e edulcorante sucralose. Não contem Glúten",
-              "unidade": "Und.",
-              "quantidade": "3.000,00",
-              "valor_referencia": "4,96"
-            },
-            {
-              "numero": "3",
-              "especificacao": "9900516362 IOGURTE NATURAL SABOR AMEIXA:rico emnutrientes, embalagem com no mínimo 1.000 ml, contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "3.000,00",
-              "valor_referencia": "12,01"
-            },
-            {
-              "numero": "4",
-              "especificacao": "9900516363 IOGURTE SABOR COCO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "3.500,00",
-              "valor_referencia": "11,48"
-            },
-            {
-              "numero": "5",
-              "especificacao": "9900516364 IOGURTE SABOR MORANGO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "5.500,00",
-              "valor_referencia": "11,97"
-            },
-            {
-              "numero": "6",
-              "especificacao": "9900516365 MANTEIGA ANIMAL, COM SAL:de primeira,acondicionado em embalagem contendo 500 g. Contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "Und.",
-              "quantidade": "4.500,00",
-              "valor_referencia": "27,60"
-            },
-            {
-              "numero": "7",
-              "especificacao": "9900516366 MORTADELA FATIADA:elaborada com matéria prima selecionada, dentro dos padrões de higiene e qualidade, embalagem contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
-              "unidade": "KG",
-              "quantidade": "1.200,00",
-              "valor_referencia": "15,90"
-            },
-            {
-              "numero": "8",
-              "especificacao": "9900516367 PICOLÉ DE FRUTAS A BASE DEÁGUA:embalagem de no mínimo 50g, Contendo as informações como: identificação do produto, marca do fabricante, tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade, normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "8.000,00",
-              "valor_referencia": "3,90"
-            },
-            {
-              "numero": "9",
-              "especificacao": "9900516368 POLPA DE FRUTA SABOR GOIABA:embalagem:com 500 ml, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "9.500,00",
-              "valor_referencia": "11,86"
-            },
-            {
-              "numero": "10",
-              "especificacao": "9900516369 POLPA DE FRUTA SABOR GRAVIOLA:embalagem plástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "6.500,00",
-              "valor_referencia": "12,13"
-            },
-            {
-              "numero": "11",
-              "especificacao": "9900516370 POLPA DE FRUTA SABOR MANGA:embalagemplástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "9.500,00",
-              "valor_referencia": "10,92"
-            },
-            {
-              "numero": "12",
-              "especificacao": "9900516371 POLPA DE FRUTA SABORMARACUJÁ:embalagem plástica com 500 ml, contendo dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "Und.",
-              "quantidade": "4.500,00",
-              "valor_referencia": "13,00"
-            },
-            {
-              "numero": "13",
-              "especificacao": "9900516372 POLPA DE FRUTA SABOR ACEROLA:embalagemplástica contendo 1kg, com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "4.800,00",
-              "valor_referencia": "11,40"
-            },
-            {
-              "numero": "14",
-              "especificacao": "9900516373 PRESUNTO:de carne de boi fatiado. Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes",
-              "unidade": "KG",
-              "quantidade": "1.500,00",
-              "valor_referencia": "27,31"
-            },
-            {
-              "numero": "15",
-              "especificacao": "9900516374 QUEIJO, TIPO MUSSARELA,FATIADO:Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
-              "unidade": "KG",
-              "quantidade": "4.000,00",
-              "valor_referencia": "37,20"
-            },
-            {
-              "numero": "16",
-              "especificacao": "9900516375 SORVETE:diversos sabores, embalagem de 2 litros, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes. tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade.",
-              "unidade": "Und.",
-              "quantidade": "1.000,00",
-              "valor_referencia": "26,81"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PE-175-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "1027 / 2026",
@@ -326823,242 +326606,6 @@
               "unidade": "UND",
               "quantidade": "1,00",
               "valor_referencia": "6.071,80"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "PE-180-2026",
-      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "1007 / 2026",
-      "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "ADJUDICADO",
-      "condutor": "SERGIO CARNEIRO CAVALCANTI DE AZEVEDO",
-      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
-      "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "21/10/2026 19:24",
-      "inicio_recepcao": "23/10/2026 08:00",
-      "fim_recepcao": "05/11/2026 08:15",
-      "inicio_disputa": "05/11/2026 08:30",
-      "objeto": "Contratação de empresa especializada em fornecimento de INSUMOS HOSPITALARES E AMBULATORIAIS (material de consumo),  a fim de atender as demandas da Secretaria Municipal de Saúde.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DvzKofUtqKngb%2FIF71bVHT7NWpVfLnXdKQ1WARwVIdnkQmTuw%2FV3qlRhEVSCVqiWirggreJ8VTOjGTVOlgKA2E4mIyQjMOG65LkIJ3jMNUTA%3D",
-      "total_lotes": 9,
-      "total_itens": 9,
-      "lotes": [
-        {
-          "numero": "1",
-          "titulo": "37393 AGULHA  30X7: AGULHA HIPODÉRMICA:DESCARTÁVEL, UTILIZADA EM APLICAÇÕES MÉDICAS COMO INJEÇÕES INTRAMUSCULARES, SUBCUTÂNEAS E ENDOVENOSAS. COMPRIMENTO: 30 MM; CALIBRE: 0,70 MM (22G); MATERIAL: AÇO INOXIDÁVEL; BISEL TRIFACETADO; ESTÉRIL, EMBALADA INDIVI",
-          "fase": "FRACASSADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "6.258,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "37393 AGULHA 30X7: AGULHA HIPODÉRMICA:DESCARTÁVEL, UTILIZADA EM APLICAÇÕES MÉDICAS COMO INJEÇÕES INTRAMUSCULARES, SUBCUTÂNEAS E ENDOVENOSAS. COMPRIMENTO: 30 MM; CALIBRE: 0,70 MM (22G); MATERIAL: AÇO INOXIDÁVEL; BISEL TRIFACETADO; ESTÉRIL, EMBALADA INDIVIDUALMENTE EM BLISTER, (CAIXA COM 100 UNIDADES). EXCLUSIVO PARA ME/EPP.",
-              "unidade": "CX",
-              "quantidade": "600,00",
-              "valor_referencia": "10,43"
-            }
-          ]
-        },
-        {
-          "numero": "2",
-          "titulo": "9900515642 KIT PAPANICOLAU DESCARTAVEL TAMANHO G::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO G. PRODUTO DE USO ÚNIC",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "32.565,00",
-          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
-          "melhor_oferta": "23.985,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900515642 KIT PAPANICOLAU DESCARTAVEL TAMANHO G::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO G. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "KIT",
-              "quantidade": "6.500,00",
-              "valor_referencia": "5,01"
-            }
-          ]
-        },
-        {
-          "numero": "3",
-          "titulo": "37403 KIT PAPANICOLAU DESCARTAVEL TAMANHO P:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO P. PRODUTO DE USO ÚNICO, DES",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "73.183,50",
-          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
-          "melhor_oferta": "60.372,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "37403 KIT PAPANICOLAU DESCARTAVEL TAMANHO P:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO P. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "KIT",
-              "quantidade": "17.550,00",
-              "valor_referencia": "4,17"
-            }
-          ]
-        },
-        {
-          "numero": "4",
-          "titulo": "37404 KIT PAPANICOLAU DESCARTAVEL TAMANHO M:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DES",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "85.932,00",
-          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
-          "melhor_oferta": "70.686,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "37404 KIT PAPANICOLAU DESCARTAVEL TAMANHO M:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE.",
-              "unidade": "KIT",
-              "quantidade": "19.800,00",
-              "valor_referencia": "4,34"
-            }
-          ]
-        },
-        {
-          "numero": "5",
-          "titulo": "9900515647 SERINGA DE 20 ML LUER-LOCK:SEM AGULHA, DESCARTÁVEL, ESTÉRIL: PRODUTO EM POLIPROPILENO, TRANSPARENTE, ATÓXICA, APIROGÊNICA, CILINDRO RETO, SILICONIZADA, PAREDE UNIFORME, ANEL DE RETENÇÃO QUE IMPEÇA E DESPRENDIMENTO DO ÊMBOLO CILINDRO, BICO COM R",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "59.000,00",
-          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
-          "melhor_oferta": "59.000,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900515647 SERINGA DE 20 ML LUER-LOCK:SEM AGULHA, DESCARTÁVEL, ESTÉRIL: PRODUTO EM POLIPROPILENO, TRANSPARENTE, ATÓXICA, APIROGÊNICA, CILINDRO RETO, SILICONIZADA, PAREDE UNIFORME, ANEL DE RETENÇÃO QUE IMPEÇA E DESPRENDIMENTO DO ÊMBOLO CILINDRO, BICO COM ROSCA QUE GARANTA CONEXÕES SEGURAS, FLANGE QUE DE APOIO AOS DEDOS, ÊMBOLO COM PISTÃO LUBRIFICADO E AJUSTADO AO CILINDRO, COM GRADUAÇÃO EM ML, NÚMEROS E TRAÇOS LEGÍVEIS. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "Und.",
-              "quantidade": "100.000,00",
-              "valor_referencia": "0,59"
-            }
-          ]
-        },
-        {
-          "numero": "6",
-          "titulo": "37409 AGULHA HIPODÉRMICA 40 X 1,2MM:COMPOSTA  POR: CÂNULA: AÇO INOX, SILICONIZADA; CANHÃO: PLÁSTICO, EM CORES DE ACORDO COM O PADRÃO DE CODIFICAÇÃO DO CALIBRE. CONEXÃO: PADRÃO, ADAPTÁVEL A SERINGAS E OUTROS DISPOSITIVOS; BISEI: TRIFACETADO, ATRAUMATICO; T",
-          "fase": "FRACASSADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "55.510,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "37409 AGULHA HIPODÉRMICA 40 X 1,2MM:COMPOSTA POR: CÂNULA: AÇO INOX, SILICONIZADA; CANHÃO: PLÁSTICO, EM CORES DE ACORDO COM O PADRÃO DE CODIFICAÇÃO DO CALIBRE. CONEXÃO: PADRÃO, ADAPTÁVEL A SERINGAS E OUTROS DISPOSITIVOS; BISEI: TRIFACETADO, ATRAUMATICO; TAMPA: PLÁSTICA PROTETORA; TRATAMENTO: APIROGÊNICA, ATÓXICA; ESTERILIDADE: ESTÉRIL; USO: DESCARTÁVEL. CAIXA COM 100 UNIDADES. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "CX",
-              "quantidade": "6.500,00",
-              "valor_referencia": "8,54"
-            }
-          ]
-        },
-        {
-          "numero": "7",
-          "titulo": "9900516314 SERINGA 3ML COM AGULHA 25X6:DISPOSITIVO MÉDICO ESTÉRIL, APIROGÊNICO E DE USO ÚNICO, PROJETADO PARA A ADMINISTRAÇÃO PRECISA DE MEDICAMENTOS OU COLETA DE FLUIDOS, O CORPO DA SERINGA POSSUI UM CILINDRO TRANSPARENTE COM MARCAÇÕES CLARAS E PRECISAS",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "7.140,00",
-          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
-          "melhor_oferta": "7.140,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516314 SERINGA 3ML COM AGULHA 25X6:DISPOSITIVO MÉDICO ESTÉRIL, APIROGÊNICO E DE USO ÚNICO, PROJETADO PARA A ADMINISTRAÇÃO PRECISA DE MEDICAMENTOS OU COLETA DE FLUIDOS, O CORPO DA SERINGA POSSUI UM CILINDRO TRANSPARENTE COM MARCAÇÕES CLARAS E PRECISAS (ESCALA DE GRADUAÇÃO EM MILILITROS), PERMITINDO A LEITURA EXATA DO VOLUME ASPIRADO, CAIXA COM 100 UNIDADES. EXCLUSIVO PARA ME/EPP.",
-              "unidade": "CX",
-              "quantidade": "250,00",
-              "valor_referencia": "28,56"
-            }
-          ]
-        },
-        {
-          "numero": "8",
-          "titulo": "9900516315 SERINGA 3ML COM AGULHA 30X7:O PRODUTO INCLUI UMA AGULHA FIXA OU ACOPLADA NO TAMANHO 30X7, O QUE CORRESPONDE A 30G (CALIBRE) POR 7MM (COMPRIMENTO). FABRICADA EM MATERIAL PLÁSTICO ESTÉRIL, ATÓXICO E TRANSPARENTE, POSSUI GRADUAÇÃO NÍTIDA PARA GARA",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "4.500,00",
-          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
-          "melhor_oferta": "4.500,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "9900516315 SERINGA 3ML COM AGULHA 30X7:O PRODUTO INCLUI UMA AGULHA FIXA OU ACOPLADA NO TAMANHO 30X7, O QUE CORRESPONDE A 30G (CALIBRE) POR 7MM (COMPRIMENTO). FABRICADA EM MATERIAL PLÁSTICO ESTÉRIL, ATÓXICO E TRANSPARENTE, POSSUI GRADUAÇÃO NÍTIDA PARA GARANTIR A DOSAGEM PRECISA DE MEDICAMENTOS. É COMUMENTE UTILIZADA PARA APLICAÇÕES INTRAMUSCULARES E ENDOVENOSAS, SENDO IDEAL PARA A ADMINISTRAÇÃO DE VACINAS, INSULINA E OUTRAS SOLUÇÕES EM PROCEDIMENTOS MÉDICOS, HOSPITALARES OU PARA AUTOAPLICAÇÃO ASSISTIDA, CAIXA COM 100 UNIDADES.EXCLUSIVO PARA ME/EPP.",
-              "unidade": "CX",
-              "quantidade": "150,00",
-              "valor_referencia": "30,00"
-            }
-          ]
-        },
-        {
-          "numero": "9",
-          "titulo": "37518 KIT PAPANICOLAU DESCARTAVEL TAMANHO M::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTALÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DE",
-          "fase": "ADJUDICADO",
-          "tipo": "GLOBAL",
-          "quantidade": "1",
-          "intervalo_minimo": "0,01",
-          "exclusivo_me": "SIM",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
-          "valor_referencia": "28.644,00",
-          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
-          "melhor_oferta": "23.496,00",
-          "total_itens": 1,
-          "itens": [
-            {
-              "numero": "1",
-              "especificacao": "37518 KIT PAPANICOLAU DESCARTAVEL TAMANHO M::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTALÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADOINDIVIDUALMENTE. COTA 25% RESERVADO PARA ME/EPP.",
-              "unidade": "KIT",
-              "quantidade": "6.600,00",
-              "valor_referencia": "4,34"
             }
           ]
         }
@@ -328905,27 +328452,480 @@
       ]
     },
     {
-      "id": "PE-141-2026",
+      "id": "PE-209-2026",
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-      "numero_adm": "801/2026",
+      "numero_adm": "1200 / 2026",
       "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "HABILITAÇÃO",
+      "situacao": "SUSPENSO",
       "condutor": "JONATAS DA SILVA SOUSA",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "26/11/2026 12:47",
+      "inicio_recepcao": "30/11/2026 08:00",
+      "fim_recepcao": "10/12/2026 08:15",
+      "inicio_disputa": "10/12/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de APARELHO DE ULTRASSONOGRAFIA (material permanente), a fim de atender as demandas da Secretaria Municipal de Saúde.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D4ZYSSK9YQO4hhoTBnulqbFLUv8QRT5P2kvv7f0COCXx0KDRBkjUp4430gKbGGGpMsXT%2Fs1_l1i73xz9xGZuQkI8yG8keMJTTu2Cph6FyjB0%3D",
+      "total_lotes": 2,
+      "total_itens": 2,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "9906900062 APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLER COLORIDO. APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLERCOLORIDO::Aparelho de ultrassonografia digital de alto desempenho para diagnóstico por imagem, com Doppler colorido, D",
+          "fase": "SUSPENSO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9906900062 APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLER COLORIDO. APARELHO DE ULTRASSONOGRAFIA PARA DIAGNÓSTICO COM DOPPLERCOLORIDO::Aparelho de ultrassonografia digital de alto desempenho para diagnóstico por imagem, com Doppler colorido, Doppler pulsado, Doppler contínuo e Power Doppler, modos B e B/M, tecnologia de processamento digital de imagens e recursos avançados de otimização da qualidade diagnóstica, destinado às aplicações em cardiologia, ginecologia, mama, abdome, obstetrícia, musculoesquelético, urologia, pequenas partes e vascular, com as seguintes características mínimas:- Aparelho fixo, composto por unidade básica sobre rodas, com sistema de movimentação e travamento;- Monitor colorido de alta resolução, com tamanho mínimo de 19 polegadas, adequado à visualização diagnóstica, com resolução compatível com a qualidade de imagem do equipamento;- Painel de operação ergonômico, com comandos de fácil acesso, iluminação adequada e possibilidade de ajuste de posicionamento e altura, quando aplicável;- No mínimo 03 (três) conexões ativas para transdutores, com seleção eletrônica pelo painel de comando;- Sistema de processamento digital de imagens de alto desempenho, com capacidade de processamento compatível com exames de elevada complexidade, sem exigência de arquitetura específica de computador ou sistema operacional;- Recursos avançados de processamento e otimização de imagem, incluindo ajuste automático de parâmetros, harmônica tecidual, harmônica de pulso invertido, composição espacial de imagens, redução de ruídos e artefatos, zoom em tempo real e em imagem congelada;- Modos de imagem bidimensional (B), modo M, Doppler colorido, Doppler pulsado ou espectral, Doppler contínuo e Power Doppler, incluindo modo tríplex em tempo real, quando aplicável;- Recursos de visualização e processamento que permitam a obtenção de imagens de alta resolução, com boa definição de estruturas superficiais e profundas, adequado contraste e redução de artefatos;- Cine Loop com capacidade de armazenamento e revisão de sequências de imagens compatível com exames de alta complexidade;- Sistema de armazenamento interno de exames, com capacidade compatível com a rotina de utilização, permitindo arquivamento, revisão, realização de medidas, inserção de textos e anotações e exportação de imagens;- No mínimo 05 (cinco) portas ou interfaces USB, ou quantidade equivalente de conexões digitais que permi",
+              "unidade": "UND",
+              "quantidade": "1,00",
+              "valor_referencia": ""
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "9906900063 ULTRASSOM PORTÁTIL COM DOPPLERCOLORIDO:Equipamento de ultrassonografia diagnóstica portátil, com processamento digital de imagens, monitor integrado de no mínimo 15 polegadas, bateria recarregável, armazenamento interno mínimo de 256 GB, conec",
+          "fase": "SUSPENSO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9906900063 ULTRASSOM PORTÁTIL COM DOPPLERCOLORIDO:Equipamento de ultrassonografia diagnóstica portátil, com processamento digital de imagens, monitor integrado de no mínimo 15 polegadas, bateria recarregável, armazenamento interno mínimo de 256 GB, conectividade Wi-Fi e saída de vídeo HDMI ou equivalente. Deverá possuir modos de imagem B, M, Doppler colorido, Doppler de potência e Doppler espectral pulsado (PW), além de imagem harmônica, composição de imagem, zoom eletrônico, otimização automática de imagem e recursos de pós-processamento. Deverá permitir exames abdominais, obstétricos, ginecológicos, vasculares, musculoesqueléticos, urológicos e de pequenas partes, bem como aplicações cardiológicas mediante transdutor apropriado. Deverá ser compatível com transdutores eletrônicos convexos, lineares e setoriais (phased array), conforme as aplicações clínicas previstas, incluindo, no mínimo, 01 transdutor convexo e 01 transdutor linear. Deverá permitir o armazenamento, a revisão e a exportação de imagens e vídeos, a elaboração de relatórios e a comunicação conforme o padrão DICOM 3.0. Equipamento com bateria interna de autonomia mínima de 1 hora, peso máximo de 5 kg, fonte de alimentação bivolt automática, maleta ou solução equivalente para transporte, acessórios necessários ao funcionamento e manual em português. Deverá atender às normas técnicas e aos requisitos sanitários aplicáveis, possuir regularização vigente perante a ANVISA. Deverão ser fornecidos todos os componentes, softwares e licenças necessários aopleno funcionamento das funcionalidades especificadas.",
+              "unidade": "UND",
+              "quantidade": "2,00",
+              "valor_referencia": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-185-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1028 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "HOMOLOGADO",
+      "condutor": "JONATAS DA SILVA SOUSA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "REGISTRO DE PREÇO",
+      "publicacao": "28/10/2026 09:37",
+      "inicio_recepcao": "30/10/2026 08:00",
+      "fim_recepcao": "12/11/2026 08:15",
+      "inicio_disputa": "12/11/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de gêneros alimentícios do tipo frios, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Ds9J0WZ_ILoVl2RJhdDkT3_v_EHl5l_TeIc2NWeT2oLS8ncywaWWO4zoMnw%2FVXIn8zwdMLeVThYC7rh3F2yBzolVcBYqSvpQsUgIbDnI14cA%3D",
+      "total_lotes": 1,
+      "total_itens": 16,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "FRIOS",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "962.830,00",
+          "vencedor": "FH SUZARTE COMERCIO ALIMENTICIOS, PAPELARIA HIGIENE PESSOAL LTDA",
+          "melhor_oferta": "958.590,00",
+          "total_itens": 16,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516360 BEBIDA LÁCTEA:Com iogurte e polpa de frutas; elaborado a partir do leite reconstituído de soro de leite, açúcar, polpa de fruta; composto de estabilizante, acidulante, conservante; aromatizante, corante, espessante; sabor de morango; conservação ambiente entre 1 a 10 graus centígrados; validade mínima de 24 dias a contar da data da entrega; acondicionado em saco plástico de polietileno (sachê) de 150g, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgão competentes.",
+              "unidade": "Und.",
+              "quantidade": "1.250,00",
+              "valor_referencia": "5,10"
+            },
+            {
+              "numero": "2",
+              "especificacao": "9900516361 IOGURTE DIET:170g, leite desnatado preparado com pedaços de morango (maltodextrina, morango, amido modificado, aromatizante, corantes, espessante, goma xantana, conservador sorbato de potássio, acidulante, ácido lático), fermento lácteo, espessantes gelatina e goma guar, e edulcorante sucralose. Não contem Glúten",
+              "unidade": "Und.",
+              "quantidade": "3.000,00",
+              "valor_referencia": "4,96"
+            },
+            {
+              "numero": "3",
+              "especificacao": "9900516362 IOGURTE NATURAL SABOR AMEIXA:rico emnutrientes, embalagem com no mínimo 1.000 ml, contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "3.000,00",
+              "valor_referencia": "12,01"
+            },
+            {
+              "numero": "4",
+              "especificacao": "9900516363 IOGURTE SABOR COCO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "3.500,00",
+              "valor_referencia": "11,48"
+            },
+            {
+              "numero": "5",
+              "especificacao": "9900516364 IOGURTE SABOR MORANGO:com polpa de fruta. Adoçado artificialmente, com fibras, 0% de gordura, consistência cremosa, acondicionada em embalagens de 1 litro, de material atóxico e estéril, fechada à vácuo, acondicionados em caixas lacradas. Embalagem deverá conter identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "5.500,00",
+              "valor_referencia": "11,97"
+            },
+            {
+              "numero": "6",
+              "especificacao": "9900516365 MANTEIGA ANIMAL, COM SAL:de primeira,acondicionado em embalagem contendo 500 g. Contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "Und.",
+              "quantidade": "4.500,00",
+              "valor_referencia": "27,60"
+            },
+            {
+              "numero": "7",
+              "especificacao": "9900516366 MORTADELA FATIADA:elaborada com matéria prima selecionada, dentro dos padrões de higiene e qualidade, embalagem contendo identificação do produto, prazo de validade, marcas e carimbos oficiais, de acordo com as Portarias e resoluções vigentes.",
+              "unidade": "KG",
+              "quantidade": "1.200,00",
+              "valor_referencia": "15,90"
+            },
+            {
+              "numero": "8",
+              "especificacao": "9900516367 PICOLÉ DE FRUTAS A BASE DEÁGUA:embalagem de no mínimo 50g, Contendo as informações como: identificação do produto, marca do fabricante, tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade, normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "8.000,00",
+              "valor_referencia": "3,90"
+            },
+            {
+              "numero": "9",
+              "especificacao": "9900516368 POLPA DE FRUTA SABOR GOIABA:embalagem:com 500 ml, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "9.500,00",
+              "valor_referencia": "11,86"
+            },
+            {
+              "numero": "10",
+              "especificacao": "9900516369 POLPA DE FRUTA SABOR GRAVIOLA:embalagem plástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "6.500,00",
+              "valor_referencia": "12,13"
+            },
+            {
+              "numero": "11",
+              "especificacao": "9900516370 POLPA DE FRUTA SABOR MANGA:embalagemplástica contendo 1kg, com dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "9.500,00",
+              "valor_referencia": "10,92"
+            },
+            {
+              "numero": "12",
+              "especificacao": "9900516371 POLPA DE FRUTA SABORMARACUJÁ:embalagem plástica com 500 ml, contendo dados de identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "Und.",
+              "quantidade": "4.500,00",
+              "valor_referencia": "13,00"
+            },
+            {
+              "numero": "13",
+              "especificacao": "9900516372 POLPA DE FRUTA SABOR ACEROLA:embalagemplástica contendo 1kg, com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "4.800,00",
+              "valor_referencia": "11,40"
+            },
+            {
+              "numero": "14",
+              "especificacao": "9900516373 PRESUNTO:de carne de boi fatiado. Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes",
+              "unidade": "KG",
+              "quantidade": "1.500,00",
+              "valor_referencia": "27,31"
+            },
+            {
+              "numero": "15",
+              "especificacao": "9900516374 QUEIJO, TIPO MUSSARELA,FATIADO:Embalagem com identificação do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes.",
+              "unidade": "KG",
+              "quantidade": "4.000,00",
+              "valor_referencia": "37,20"
+            },
+            {
+              "numero": "16",
+              "especificacao": "9900516375 SORVETE:diversos sabores, embalagem de 2 litros, contendo as informações do produto, marca do fabricante, prazo de validade e de acordo com as Normas vigentes e registros nos órgãos competentes. tabela de informações nutricionais, nome/CNPJ do fabricante, marca do produto, endereço, composição, data de fabricação ou lote, prazo/data de validade.",
+              "unidade": "Und.",
+              "quantidade": "1.000,00",
+              "valor_referencia": "26,81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-180-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1007 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "HOMOLOGADO",
+      "condutor": "SERGIO CARNEIRO CAVALCANTI DE AZEVEDO",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO PARCELADA",
-      "publicacao": "22/09/2026 09:06",
-      "inicio_recepcao": "13/10/2026 08:00",
-      "fim_recepcao": "27/10/2026 10:15",
-      "inicio_disputa": "27/10/2026 10:30",
-      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO VEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DgUMkfyQUbsRdceOYALRk6C5TujWFADLrbwt8gyR%2F3JXfRDeovi21Zoau1UC7vnt7Y%2FkiQ5UI2kZYHCLK8YUVLLr07z9t%2FsoSy4A%2FjRMA9sA%3D",
+      "publicacao": "21/10/2026 19:24",
+      "inicio_recepcao": "23/10/2026 08:00",
+      "fim_recepcao": "05/11/2026 08:15",
+      "inicio_disputa": "05/11/2026 08:30",
+      "objeto": "Contratação de empresa especializada em fornecimento de INSUMOS HOSPITALARES E AMBULATORIAIS (material de consumo),  a fim de atender as demandas da Secretaria Municipal de Saúde.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DIvSTy0gwz6OX0fF7ZeTtEWiUD_mdB4UoKFQGGQl_XsBMvcCB8OEu9ixxfYRSI13e9bY6qEPi9TpjtM_SYsUa3OjZR%2Fehn5tm5zphw7vh28Y%3D",
+      "total_lotes": 9,
+      "total_itens": 9,
+      "lotes": [
+        {
+          "numero": "1",
+          "titulo": "37393 AGULHA  30X7: AGULHA HIPODÉRMICA:DESCARTÁVEL, UTILIZADA EM APLICAÇÕES MÉDICAS COMO INJEÇÕES INTRAMUSCULARES, SUBCUTÂNEAS E ENDOVENOSAS. COMPRIMENTO: 30 MM; CALIBRE: 0,70 MM (22G); MATERIAL: AÇO INOXIDÁVEL; BISEL TRIFACETADO; ESTÉRIL, EMBALADA INDIVI",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "6.258,00",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "37393 AGULHA 30X7: AGULHA HIPODÉRMICA:DESCARTÁVEL, UTILIZADA EM APLICAÇÕES MÉDICAS COMO INJEÇÕES INTRAMUSCULARES, SUBCUTÂNEAS E ENDOVENOSAS. COMPRIMENTO: 30 MM; CALIBRE: 0,70 MM (22G); MATERIAL: AÇO INOXIDÁVEL; BISEL TRIFACETADO; ESTÉRIL, EMBALADA INDIVIDUALMENTE EM BLISTER, (CAIXA COM 100 UNIDADES). EXCLUSIVO PARA ME/EPP.",
+              "unidade": "CX",
+              "quantidade": "600,00",
+              "valor_referencia": "10,43"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "9900515642 KIT PAPANICOLAU DESCARTAVEL TAMANHO G::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO G. PRODUTO DE USO ÚNIC",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "32.565,00",
+          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
+          "melhor_oferta": "23.985,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900515642 KIT PAPANICOLAU DESCARTAVEL TAMANHO G::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO G. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "KIT",
+              "quantidade": "6.500,00",
+              "valor_referencia": "5,01"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "37403 KIT PAPANICOLAU DESCARTAVEL TAMANHO P:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO P. PRODUTO DE USO ÚNICO, DES",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "73.183,50",
+          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
+          "melhor_oferta": "60.372,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "37403 KIT PAPANICOLAU DESCARTAVEL TAMANHO P:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO P. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "KIT",
+              "quantidade": "17.550,00",
+              "valor_referencia": "4,17"
+            }
+          ]
+        },
+        {
+          "numero": "4",
+          "titulo": "37404 KIT PAPANICOLAU DESCARTAVEL TAMANHO M:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DES",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "NÃO",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "85.932,00",
+          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
+          "melhor_oferta": "70.686,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "37404 KIT PAPANICOLAU DESCARTAVEL TAMANHO M:KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTA LÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADO INDIVIDUALMENTE.",
+              "unidade": "KIT",
+              "quantidade": "19.800,00",
+              "valor_referencia": "4,34"
+            }
+          ]
+        },
+        {
+          "numero": "5",
+          "titulo": "9900515647 SERINGA DE 20 ML LUER-LOCK:SEM AGULHA, DESCARTÁVEL, ESTÉRIL: PRODUTO EM POLIPROPILENO, TRANSPARENTE, ATÓXICA, APIROGÊNICA, CILINDRO RETO, SILICONIZADA, PAREDE UNIFORME, ANEL DE RETENÇÃO QUE IMPEÇA E DESPRENDIMENTO DO ÊMBOLO CILINDRO, BICO COM R",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "59.000,00",
+          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
+          "melhor_oferta": "59.000,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900515647 SERINGA DE 20 ML LUER-LOCK:SEM AGULHA, DESCARTÁVEL, ESTÉRIL: PRODUTO EM POLIPROPILENO, TRANSPARENTE, ATÓXICA, APIROGÊNICA, CILINDRO RETO, SILICONIZADA, PAREDE UNIFORME, ANEL DE RETENÇÃO QUE IMPEÇA E DESPRENDIMENTO DO ÊMBOLO CILINDRO, BICO COM ROSCA QUE GARANTA CONEXÕES SEGURAS, FLANGE QUE DE APOIO AOS DEDOS, ÊMBOLO COM PISTÃO LUBRIFICADO E AJUSTADO AO CILINDRO, COM GRADUAÇÃO EM ML, NÚMEROS E TRAÇOS LEGÍVEIS. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "Und.",
+              "quantidade": "100.000,00",
+              "valor_referencia": "0,59"
+            }
+          ]
+        },
+        {
+          "numero": "6",
+          "titulo": "37409 AGULHA HIPODÉRMICA 40 X 1,2MM:COMPOSTA  POR: CÂNULA: AÇO INOX, SILICONIZADA; CANHÃO: PLÁSTICO, EM CORES DE ACORDO COM O PADRÃO DE CODIFICAÇÃO DO CALIBRE. CONEXÃO: PADRÃO, ADAPTÁVEL A SERINGAS E OUTROS DISPOSITIVOS; BISEI: TRIFACETADO, ATRAUMATICO; T",
+          "fase": "FRACASSADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "55.510,00",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "37409 AGULHA HIPODÉRMICA 40 X 1,2MM:COMPOSTA POR: CÂNULA: AÇO INOX, SILICONIZADA; CANHÃO: PLÁSTICO, EM CORES DE ACORDO COM O PADRÃO DE CODIFICAÇÃO DO CALIBRE. CONEXÃO: PADRÃO, ADAPTÁVEL A SERINGAS E OUTROS DISPOSITIVOS; BISEI: TRIFACETADO, ATRAUMATICO; TAMPA: PLÁSTICA PROTETORA; TRATAMENTO: APIROGÊNICA, ATÓXICA; ESTERILIDADE: ESTÉRIL; USO: DESCARTÁVEL. CAIXA COM 100 UNIDADES. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "CX",
+              "quantidade": "6.500,00",
+              "valor_referencia": "8,54"
+            }
+          ]
+        },
+        {
+          "numero": "7",
+          "titulo": "9900516314 SERINGA 3ML COM AGULHA 25X6:DISPOSITIVO MÉDICO ESTÉRIL, APIROGÊNICO E DE USO ÚNICO, PROJETADO PARA A ADMINISTRAÇÃO PRECISA DE MEDICAMENTOS OU COLETA DE FLUIDOS, O CORPO DA SERINGA POSSUI UM CILINDRO TRANSPARENTE COM MARCAÇÕES CLARAS E PRECISAS",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "7.140,00",
+          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
+          "melhor_oferta": "7.140,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516314 SERINGA 3ML COM AGULHA 25X6:DISPOSITIVO MÉDICO ESTÉRIL, APIROGÊNICO E DE USO ÚNICO, PROJETADO PARA A ADMINISTRAÇÃO PRECISA DE MEDICAMENTOS OU COLETA DE FLUIDOS, O CORPO DA SERINGA POSSUI UM CILINDRO TRANSPARENTE COM MARCAÇÕES CLARAS E PRECISAS (ESCALA DE GRADUAÇÃO EM MILILITROS), PERMITINDO A LEITURA EXATA DO VOLUME ASPIRADO, CAIXA COM 100 UNIDADES. EXCLUSIVO PARA ME/EPP.",
+              "unidade": "CX",
+              "quantidade": "250,00",
+              "valor_referencia": "28,56"
+            }
+          ]
+        },
+        {
+          "numero": "8",
+          "titulo": "9900516315 SERINGA 3ML COM AGULHA 30X7:O PRODUTO INCLUI UMA AGULHA FIXA OU ACOPLADA NO TAMANHO 30X7, O QUE CORRESPONDE A 30G (CALIBRE) POR 7MM (COMPRIMENTO). FABRICADA EM MATERIAL PLÁSTICO ESTÉRIL, ATÓXICO E TRANSPARENTE, POSSUI GRADUAÇÃO NÍTIDA PARA GARA",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "4.500,00",
+          "vencedor": "MCS ATACADISTA DE MEDICAMENTOS E PRODUTOS FARMACEUTICOS LTDA",
+          "melhor_oferta": "4.500,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9900516315 SERINGA 3ML COM AGULHA 30X7:O PRODUTO INCLUI UMA AGULHA FIXA OU ACOPLADA NO TAMANHO 30X7, O QUE CORRESPONDE A 30G (CALIBRE) POR 7MM (COMPRIMENTO). FABRICADA EM MATERIAL PLÁSTICO ESTÉRIL, ATÓXICO E TRANSPARENTE, POSSUI GRADUAÇÃO NÍTIDA PARA GARANTIR A DOSAGEM PRECISA DE MEDICAMENTOS. É COMUMENTE UTILIZADA PARA APLICAÇÕES INTRAMUSCULARES E ENDOVENOSAS, SENDO IDEAL PARA A ADMINISTRAÇÃO DE VACINAS, INSULINA E OUTRAS SOLUÇÕES EM PROCEDIMENTOS MÉDICOS, HOSPITALARES OU PARA AUTOAPLICAÇÃO ASSISTIDA, CAIXA COM 100 UNIDADES.EXCLUSIVO PARA ME/EPP.",
+              "unidade": "CX",
+              "quantidade": "150,00",
+              "valor_referencia": "30,00"
+            }
+          ]
+        },
+        {
+          "numero": "9",
+          "titulo": "37518 KIT PAPANICOLAU DESCARTAVEL TAMANHO M::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTALÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DE",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
+          "quantidade": "1",
+          "intervalo_minimo": "0,01",
+          "exclusivo_me": "SIM",
+          "local_entrega": "CONFORME EDITAL",
+          "garantia": "CONFORME EDITAL",
+          "valor_referencia": "28.644,00",
+          "vencedor": "SAUDE MED MATERIAL HOSPITALAR LTDA-ME",
+          "melhor_oferta": "23.496,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "37518 KIT PAPANICOLAU DESCARTAVEL TAMANHO M::KIT COMPLETO PARA A REALIZAÇÃO DO EXAME DE PAPANICOLAU, CONTENDO 1 ESPÁTULA DE AYRES, 1 ESCOVA CERVICAL, 1 LÂMINA DE VIDRO, 1 CAIXA PORTALÂMINAS, 1 PAR DE LUVAS E 1 ESPÉCULO TAMANHO M. PRODUTO DE USO ÚNICO, DESCARTÁVEL, EMBALADOINDIVIDUALMENTE. COTA 25% RESERVADO PARA ME/EPP.",
+              "unidade": "KIT",
+              "quantidade": "6.600,00",
+              "valor_referencia": "4,34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PE-141-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "801 / 2026",
+      "modalidade": "PREGÃO ELETRÔNICO",
+      "situacao": "CANCELADO",
+      "condutor": "JONATAS DA SILVA SOUSA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "tipo_contrato": "AQUISIÇÃO",
+      "publicacao": "27/08/2026 17:04",
+      "inicio_recepcao": "31/08/2026 08:00",
+      "fim_recepcao": "18/09/2026 08:15",
+      "inicio_disputa": "18/09/2026 08:30",
+      "objeto": "Contratação de empresa especializada em prestação de serviço de MONITORAMENTO E RASTREAMENTO\nVEICULAR COM FORNECIMENTO, EM REGIME DE COMODATO, DOS EQUIPAMENTOS RASTREADORES E ACESSÓRIOS, a fim de atender as demandas da Secretaria Municipal de Administração e demais Secretarias.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Dkalkblpgw3PUWIOrJZ4%2FGKiiOCCbLgf7EpR0grdoUgdptnjmlINzeUpoXWST321jeqZ4a6Q9Y_g4atRiM5h0CLo5lv3MUc69oPsiN26h%2F0g%3D",
       "total_lotes": 1,
       "total_itens": 1,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "Rastreamento e monitoramento veicular",
-          "fase": "HABILITAÇÃO",
+          "titulo": "MONITORAMENTO VEICULO",
+          "fase": "CANCELADO",
           "tipo": "GLOBAL",
           "quantidade": "1",
           "intervalo_minimo": "0,01",
@@ -328933,14 +328933,14 @@
           "local_entrega": "CONFORME EDITAL",
           "garantia": "CONFORME EDITAL",
           "valor_referencia": "201.548,16",
-          "vencedor": "TORKYS SISTEMAS E EQUIPAMENTOS LTDA ME",
-          "melhor_oferta": "55.408,32",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
           "total_itens": 1,
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinados à gestão da frota de frota, por meio de sistema informatizado em plataforma web e aplicativo móvel, com monitoramento em tempo real, dos deslocamentos, paradas, velocidades, eventos e demais informações operacionais da frota, emissão de relatórios gerenciais e transmissão de dados por tecnologia GPS/GSM/GPRS ou superior, contemplando o fornecimento, em regime de comodato, dos equipamentos rastreadores, acessórios e demais componentes necessários ao pleno funcionamento da solução, incluindo conectividade de dados, instalação, configuração, ativação, manutenção preventiva e corretiva, substituição de equipamentos quando necessária, disponibilização de sistema web para até 5 usuários simultâneos, suporte técnico e garantia de funcionamento durante toda a vigência contratual.",
-              "unidade": "SERV",
+              "especificacao": "9903312120 Rastreamento e monitoramento veicular:destinadosà gestão da frota de frota, por meio de sistema informatizado emplataforma web e aplicativo móvel, com monitoramento emtempo real, dos deslocamentos, paradas, velocidades, eventos edemais informações operacionais da frota, emissão de relatóriosgerenciais e transmissão de dados por tecnologiaGPS/GSM/GPRS ou superior, contemplando o fornecimento, emregime de comodato, dos equipamentos rastreadores, acessóriose demais componentes necessários ao pleno funcionamento dasolução, incluindo conectividade de dados, instalação,configuração, ativação, manutenção preventiva e corretiva,substituição de equipamentos quando necessária,disponibilização de sistema web para até 5 usuários simultâneos,suporte técnico e garantia de funcionamento durante toda avigência contratual.",
+              "unidade": "SER",
               "quantidade": "264,00",
               "valor_referencia": "763,44"
             }
@@ -328953,29 +328953,29 @@
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "758/2025",
       "modalidade": "CREDENCIAMENTO",
-      "situacao": "EM FINALIZAÇÃO",
+      "situacao": "SUSPENSO",
       "condutor": "MAGDA DE SELES GUIMARÃES",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "03/06/2025 16:35",
+      "publicacao": "03/06/2025 11:48",
       "inicio_recepcao": "13/06/2025 08:00",
-      "fim_recepcao": "15/06/2026 08:00",
+      "fim_recepcao": "15/06/2026 00:00",
       "inicio_disputa": "",
-      "objeto": "CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS ESPECIALIZADOS EM ANÁLISE PATOLÓGICA PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DJ2YRanji_jhPhvYbWIeZ9WvV1c12xLpyrhcaHdUrTjB61LoIuGZW89hnEgdV8Nas0QhqwiMEop92A%2Ff%2FUz%2FFWe%2F4Grc%2Fm496P0YDCtkPlSI%3D",
-      "total_lotes": 6,
-      "total_itens": 6,
+      "objeto": "Credenciamento de pessoa jurídica para PRESTAÇÃO DE SERVIÇOS\n MÉDICOS ESPECIALIZADOS EM ANÁLISE PATOLÓGICA para atender as demandas da\n Secretaria Municipal de Saúde.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DRI08_89XONB73OBeFGp1j9DgVsqGTafIUtaPk2EhGaRffsb2b86PHsQhDqoQL2ixzbyyX9oo8UgUTBr7vgOzWA660rmtlm5cQIpaVgsjJSc%3D",
+      "total_lotes": 9,
+      "total_itens": 9,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "33436 BIÓPSIA SIMPLES",
-          "fase": "HABILITAÇÃO",
+          "titulo": "33436 BIÓPSIA SIMPLES:BIÓPSIA SIMPLES",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "60,19",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -328985,21 +328985,45 @@
               "numero": "1",
               "especificacao": "33436 BIÓPSIA SIMPLES:BIÓPSIA SIMPLES",
               "unidade": "SERV",
-              "quantidade": "2.500,00",
+              "quantidade": "1.875,00",
               "valor_referencia": "60,19"
             }
           ]
         },
         {
           "numero": "2",
-          "titulo": "9903311392 CITOLOGIA EM MEIO LIQUIDO",
-          "fase": "HABILITAÇÃO",
+          "titulo": "909911235 BIOPSIA SIMPLES:BIÓPSIA SIMPLES. COTA DE 25% RESERVADA PARA  ME/EPP.",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
+          "valor_referencia": "60,19",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "909911235 BIOPSIA SIMPLES:BIÓPSIA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP.",
+              "unidade": "SERV",
+              "quantidade": "625,00",
+              "valor_referencia": "60,19"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "9903311392 CITOLOGIA EM MEIO LIQUIDO - BRONQUIO: CITOLOGIA EM MEIO LIQUIDO - BRONQUIO EXCLUSIVO PARA ME/EPP",
+          "fase": "SUSPENSO",
+          "tipo": "UNITÁRIO",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "62,25",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -329007,7 +329031,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903311392 CITOLOGIA EM MEIO LIQUIDO - BRONQUIO:CITOLOGIA EM MEIO LIQUIDO - BRONQUIO.",
+              "especificacao": "CITOLOGIA EM MEIO LIQUIDO - BRONQUIO: CITOLOGIA EM MEIO LIQUIDO - BRONQUIO EXCLUSIVO PARA ME/EPP",
               "unidade": "SERV",
               "quantidade": "100,00",
               "valor_referencia": "62,25"
@@ -329015,15 +329039,15 @@
           ]
         },
         {
-          "numero": "3",
-          "titulo": "9903311373 COLORAÇÃO ESPECIAL",
-          "fase": "HABILITAÇÃO",
+          "numero": "4",
+          "titulo": "9903311373 COLORAÇÃO ESPECIAL:Marcação da biópsia por corantes especiais. EXCLUSIVO PARA ME/EPP",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "33,65",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -329031,7 +329055,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903311373 COLORAÇÃO ESPECIAL: Marcação da biópsia por corantes especiais.",
+              "especificacao": "9903311373 COLORAÇÃO ESPECIAL:Marcação da biópsia por corantes especiais. EXCLUSIVO PARA ME/EPP",
               "unidade": "SERV",
               "quantidade": "50,00",
               "valor_referencia": "33,65"
@@ -329039,15 +329063,15 @@
           ]
         },
         {
-          "numero": "4",
-          "titulo": "9903311378 CORE BYOPSY",
-          "fase": "HABILITAÇÃO",
+          "numero": "5",
+          "titulo": "9903311378 CORE BYOPSY:CORE BYOPSY. EXCLUSIVO PARA ME/EPP",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
-          "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "68,46",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -329055,7 +329079,7 @@
           "itens": [
             {
               "numero": "1",
-              "especificacao": "9903311378 CORE BYOPSY:CORE BYOPSY.",
+              "especificacao": "9903311378 CORE BYOPSY:CORE BYOPSY. EXCLUSIVO PARA ME/EPP",
               "unidade": "SERV",
               "quantidade": "100,00",
               "valor_referencia": "68,46"
@@ -329063,15 +329087,15 @@
           ]
         },
         {
-          "numero": "5",
-          "titulo": "33437 PEÇA CIRÚRGICA SIMPLES",
-          "fase": "HABILITAÇÃO",
+          "numero": "6",
+          "titulo": "33437 PEÇA CIRÚRGICA SIMPLES:PEÇA CIRÚRGICA SIMPLES",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "75,00",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -329081,21 +329105,45 @@
               "numero": "1",
               "especificacao": "33437 PEÇA CIRÚRGICA SIMPLES:PEÇA CIRÚRGICA SIMPLES",
               "unidade": "SERV",
-              "quantidade": "2.500,00",
+              "quantidade": "1.875,00",
               "valor_referencia": "75,00"
             }
           ]
         },
         {
-          "numero": "6",
-          "titulo": "9903311384 PEÇA CIRÚRGICA COMPLEXA",
-          "fase": "HABILITAÇÃO",
+          "numero": "7",
+          "titulo": "9909911236 PEÇA CIRURGICA SIMPLES:PEÇA CIRURGICA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP",
+          "fase": "SUSPENSO",
+          "tipo": "UNITÁRIO",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
+          "valor_referencia": "75,00",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9909911236 PEÇA CIRURGICA SIMPLES:PEÇA CIRURGICA SIMPLES. COTA DE 25% RESERVADA PARA ME/EPP",
+              "unidade": "SERV",
+              "quantidade": "625,00",
+              "valor_referencia": "75,00"
+            }
+          ]
+        },
+        {
+          "numero": "8",
+          "titulo": "9903311384 PEÇA CIRÚRGICA COMPLEXA:PEÇA CIRÚRGICA COMPLEXA",
+          "fase": "SUSPENSO",
           "tipo": "UNITÁRIO",
           "quantidade": "1",
           "intervalo_minimo": "0,00",
           "exclusivo_me": "NÃO",
-          "local_entrega": "CONFORME EDITAL",
-          "garantia": "CONFORME EDITAL",
+          "local_entrega": "",
+          "garantia": "",
           "valor_referencia": "243,42",
           "vencedor": "",
           "melhor_oferta": "0,00",
@@ -329105,7 +329153,31 @@
               "numero": "1",
               "especificacao": "9903311384 PEÇA CIRÚRGICA COMPLEXA:PEÇA CIRÚRGICA COMPLEXA",
               "unidade": "UN",
-              "quantidade": "1.500,00",
+              "quantidade": "1.125,00",
+              "valor_referencia": "243,42"
+            }
+          ]
+        },
+        {
+          "numero": "9",
+          "titulo": "9909911237 PEÇA CIRURGICA COMPLEXA:PEÇA CIRURGICA COMPLEXA. COTA DE  25%  RESERVADA PARA ME/EPP.",
+          "fase": "SUSPENSO",
+          "tipo": "UNITÁRIO",
+          "quantidade": "1",
+          "intervalo_minimo": "0,00",
+          "exclusivo_me": "SIM",
+          "local_entrega": "",
+          "garantia": "",
+          "valor_referencia": "243,42",
+          "vencedor": "",
+          "melhor_oferta": "0,00",
+          "total_itens": 1,
+          "itens": [
+            {
+              "numero": "1",
+              "especificacao": "9909911237 PEÇA CIRURGICA COMPLEXA:PEÇA CIRURGICA COMPLEXA. COTA DE 25% RESERVADA PARA ME/EPP.",
+              "unidade": "SERV",
+              "quantidade": "375,00",
               "valor_referencia": "243,42"
             }
           ]
@@ -329117,38 +329189,38 @@
       "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
       "numero_adm": "705/2024",
       "modalidade": "PREGÃO ELETRÔNICO",
-      "situacao": "SUSPENSO",
-      "condutor": "VICTOR KINIDEL DETHLING",
+      "situacao": "HOMOLOGADO",
+      "condutor": "MAGDA DE SELES GUIMARÃES",
       "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
       "tipo_contrato": "AQUISIÇÃO",
-      "publicacao": "15/05/2024 18:26",
-      "inicio_recepcao": "16/05/2024 08:00",
-      "fim_recepcao": "12/06/2024 09:45",
-      "inicio_disputa": "12/06/2024 10:00",
-      "objeto": "Contratação de instituição financeira para prestação de serviços bancários para centralização, gerenciamento e processamento de créditos da folha de pagamento dos servidores, a fim de atender as demandas da Prefeitura de Teixeira de Freitas, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
-      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5D8yA4j30Jl2NMSYyYD_%2FujARB58oyDRU7JhMa9nt0hT4GtEuBkyN98eJsVIWBuua0JXDBRg2P4oESc88_gq5zEbkBGatKfiBqxoeMCcEc4Ow%3D",
+      "publicacao": "13/06/2024 18:49",
+      "inicio_recepcao": "14/06/2024 08:00",
+      "fim_recepcao": "10/07/2024 13:45",
+      "inicio_disputa": "10/07/2024 14:00",
+      "objeto": "O objeto da presente licitação é a contratação de INSTITUIÇÃO FINANCEIRA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES, a fim de atender as demandas da Secretaria Municipal de Administração, conforme condições, quantidades e especificações no Edital, Termo de Referência e seus Anexos.",
+      "link": "https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Dwk0LpJ_rNwWeFIlIca9ES75dJVDsmC0SYkTqCEYMoQ%2F7ZYZJA6IwCBxydaDv%2F3h2UyPzikrqgtky%2FfZxWk5Ou%2FIzAs0tMehlyYBOiMKK5Hg%3D",
       "total_lotes": 1,
       "total_itens": 1,
       "lotes": [
         {
           "numero": "1",
-          "titulo": "LOTE 01",
-          "fase": "SUSPENSO",
-          "tipo": "UNITÁRIO",
+          "titulo": "SERVIÇOS BANCÁRIOS",
+          "fase": "HOMOLOGADO",
+          "tipo": "GLOBAL",
           "quantidade": "1",
-          "intervalo_minimo": "100,00",
+          "intervalo_minimo": "0,01",
           "exclusivo_me": "NÃO",
           "local_entrega": "CONFORME EDITAL",
           "garantia": "CONFORME EDITAL",
           "valor_referencia": "6.052.150,00",
-          "vencedor": "",
-          "melhor_oferta": "0,00",
+          "vencedor": "ITAÚ UNIBANCO S.A.",
+          "melhor_oferta": "6.053.000,00",
           "total_itens": 1,
           "itens": [
             {
               "numero": "1",
               "especificacao": "CONTRATAÇÃO DE INSTITUIÇÃO FINANCEIRA: ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS PARA CENTRALIZAÇÃO, GERENCIAMENTO E PROCESSAMENTO DE CRÉDITOS DA FOLHA DE PAGAMENTO DOS SERVIDORES DA PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS/BA.",
-              "unidade": "SERVIÇO",
+              "unidade": "UN",
               "quantidade": "1,00",
               "valor_referencia": "6.052.150,00"
             }

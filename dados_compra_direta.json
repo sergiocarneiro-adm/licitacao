@@ -1,9 +1,9 @@
 {
   "metadata": {
     "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-    "total_registros": 756,
-    "total_itens": 2570,
-    "atualizado_em": "20261204_131208"
+    "total_registros": 767,
+    "total_itens": 2599,
+    "atualizado_em": "20261210_080142"
   },
   "registros": [
     {
@@ -42334,6 +42334,538 @@
           "marca": "NÃO SE APLICA",
           "modelo": "NÃO SE APLICA",
           "valor": "1500,0000"
+        }
+      ]
+    },
+    {
+      "id": "3IL-181-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1292-2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "08/12/2026 12:20:12",
+      "data_conclusao": "08/12/2026 12:20:21",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Arts. 74, IV, e 79, I da Lei Federal nº 14.133/2021, Decreto Municipal nº 85, de 2024, em seus arts. 2º, I, e 5º, VII e demais legislações e regulamentações específicas",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Empresa WSC SERVICOS MEDICOS LTDA, para prestação de serviços médicos\nespecializados (NEFROLOGIA) conforme o edital de credenciamento CD 003/2025, para atender às necessidades do Complexo Regulador.",
+      "observacao": "sob responsabilidade da Secretaria Municipal de Saúde.",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DQV0ljVv8h99FRu7flcUT%2F3hXQy_JQLfkfRlm54icu_ETr%2FB22JprZSNA8_B_H5yZiZ0pNm4IXE7OPsbSQRS5IOKAwv9RoGRAXj8autvBx8E%3D",
+      "total_itens": 2,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "999898990 CONSULTA MEDICA EM ATENÇÃOESPECIALIZADA EM NEFROLOGIA -REGULAÇÃOCONTRAPARTIDA:CONSULTA MEDICA EM ATENÇÃOESPECIALIZADA EM NEFROLOGIA -REGULAÇÃOCONTRAPARTIDA",
+          "quantidade": "1200,0000",
+          "unidade": "SER",
+          "fornecedor": "WSC SERVICOS MEDICOS LTDA",
+          "marca": "NAO SE APLICA",
+          "modelo": "NAO SE APLICA",
+          "valor": "10,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "999898991 CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA EM NEFROLOGIA -REGULAÇÃOSUS:CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA EM NEFROLOGIA -REGULAÇÃOSUS",
+          "quantidade": "1200,0000",
+          "unidade": "SER",
+          "fornecedor": "WSC SERVICOS MEDICOS LTDA",
+          "marca": "NAO SE APLICA",
+          "modelo": "NAO SE APLICA",
+          "valor": "50,0000"
+        }
+      ]
+    },
+    {
+      "id": "3IL-161-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1130/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "08/12/2026 11:51:57",
+      "data_conclusao": "08/12/2026 11:52:06",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Arts. 74, IV, e 79, I da Lei Federal nº 14.133/2021, Decreto Municipal nº 85, de 2024, em seus arts. 2º, I, e 5º, VII e demais legislações e regulamentações específicas.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Empresa ALLIANCE MED – SERVICOS MEDICOS LTDA, para prestação de serviços médicos especializados (PSIQUIATRIA) conforme o edital de credenciamento CD-003/2025, para atender às necessidades do Complexo Regulador.",
+      "observacao": "sob responsabilidade da Secretaria Municipal de Saúde.",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DVbyGNM%2FPEA4D092ROlwzYh9mZIuewBQUMo5hrAtR4oHb82uD0lhE3bK9AykdIP1fjCBxXzMAmYmHYri%2FTcSv2ASI4V4SZ9SUXihvGVqlTfw%3D",
+      "total_itens": 2,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "969997981 CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA EM PSIQUIATRIA -REGULAÇÃORECURSO SUS:CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA EM PSIQUIATRIA -REGULAÇÃORECURSO SUS",
+          "quantidade": "1200,0000",
+          "unidade": "SER",
+          "fornecedor": "ALLIANCE MED - SERVICOS MEDICOS LTDA",
+          "marca": "NAO SE APLICA",
+          "modelo": "NAO SE APLICA",
+          "valor": "10,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "969997980 CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA EM PSIQUIATRIA -REGULAÇÃOCONTRA PARTIDA:CONSULTA MEDICA EM ATENÇÃOESPECIALIZADA EM PSIQUIATRIA -REGULAÇÃOCONTRA PARTIDA",
+          "quantidade": "1200,0000",
+          "unidade": "SER",
+          "fornecedor": "ALLIANCE MED - SERVICOS MEDICOS LTDA",
+          "marca": "NAO SE APLICA",
+          "modelo": "NAO SE APLICA",
+          "valor": "68,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-206-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1421/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 09:59:01",
+      "data_conclusao": "07/12/2026 09:59:05",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da empresa 51.841.808 MARIA RAFAELLA MARQUES DE PAIVA, para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DLR0a10iHCbPCV5yGyMtttBxmiibCEQp8BuNeiZhzdXCrD4Y_yItyehVmDYQBicfO6XID21y6900yLYCMMbiaOlVndn1%2FF4cKxGTUuyrcYkQ%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312251 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "51.841.808 MARIA RAFAELLA MARQUES DE PAIVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312258 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "51.841.808 MARIA RAFAELLA MARQUES DE PAIVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "99033122539 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "51.841.808 MARIA RAFAELLA MARQUES DE PAIVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-205-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1420/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 09:50:38",
+      "data_conclusao": "07/12/2026 09:50:42",
+      "artigo": "Art. 1º, § 2º",
+      "inciso": "caput",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da empresa 22.805.747 JOAO PEDRO DE QUEIROZ MORALES para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DtafJYp3cRTzy9JNDAlJOthdEMYQt5YscwMhDmGIrSRMzqP8vVVYtFC5bmDrHZ27HFWX44Vpb7C%2FgVy%2FEwdPNBrsUj9BXHiDe8fkYNn7BC_E%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312254 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "22.805.747 JOAO PEDRO DE QUEIROZ MORALES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312255 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "22.805.747 JOAO PEDRO DE QUEIROZ MORALES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312253 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "22.805.747 JOAO PEDRO DE QUEIROZ MORALES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-204-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1419/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 09:26:38",
+      "data_conclusao": "07/12/2026 09:26:41",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação do parecerista JACKSON MILLER DA SILVA, para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DFrD_Nd5yc8G%2F2qjbMFm1wWMrfRiLPOswbvM5lgoFPQoAf39_56Bh_HCNjDnGtlcnvwBOvcUdksEDYBRPp9D2XaelUNqdn4hjZZkAUn4PHjM%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312251 SERVIÇO DE AVALIAÇÃO TÉCNICA DEPROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS",
+          "quantidade": "30,0000",
+          "unidade": "UN",
+          "fornecedor": "JACKSON MILLER DA SILVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312252 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "JACKSON MILLER DA SILVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312253 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DEPARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "JACKSON MILLER DA SILVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-203-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1418/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 08:45:46",
+      "data_conclusao": "07/12/2026 08:45:56",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação do parecerista ALDRIN VIANNA DE SANTANA para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DmrOSR02aEqvwFZc1oWdFQwzWaV5cfN8PIFrzjUJ1DJexKZ0Nahw6WAbj88mwtyLii6aqzov7jKkne6f6JjY9tHR_vdYUrFLrsn2Cjn%2F0rAo%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312248 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALDRIN VIANNA DE SANTANA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312249 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALDRIN VIANNA DE SANTANA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312250 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALDRIN VIANNA DE SANTANA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-202-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1417/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 08:12:18",
+      "data_conclusao": "07/12/2026 08:12:24",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da parecerista CINTYA DOS SANTOS CALLADO para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DF9pciQVOUOE5K7I58SzIeSXnjH8rZKrQnIHbCvvKRwySbElTbj0vCAac0MZai%2FQ%2FzrsFpNWLvkFktFK9lTcmwmaEcED9wl5MHC1IvcK3EB4%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312245 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS",
+          "quantidade": "30,0000",
+          "unidade": "UN",
+          "fornecedor": "CINTYA DOS SANTOS CALLADO",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312246 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "CINTYA DOS SANTOS CALLADO",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312247 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "CINTYA DOS SANTOS CALLADO",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-201-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1416/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 08:06:51",
+      "data_conclusao": "07/12/2026 08:06:55",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da parecerista ALINE DA SILVA FELIPE para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DAovDpP35X3mPMnIIHDkbJ7XyVQdKfjel2719qxLIvxPJ4iu06oagWmPaUXW3dVhIySnp2aeqxrepIb1wPOFPv37j7bUAcFP3DDPpRsXAJ2c%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312244 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS: realizada através da atribuição fundamentada de notas aos quesitos descritos nos editais de seleção, com o intuito de verificar o atendimento às diretrizes do Edital em andamento realizado pela Secretaria Municipal de Cultura e Turismo de Teixeira de Freitas-BA, bem como a análise técnica da planilha orçamentária, quando for o caso, na qual caberá ao profissional emitir parecer técnico sobre a proposta, bem como sobre a compatibilidade dos preços apresentados na planilha orçamentária do projeto com os valores praticados pelo mercado e outros aspectos relevantes descritos nos critérios de avaliação de cada edital. Compreende, ainda, a análise técnica da planilha orçamentária, quando couber, cabendo ao profissional emitir parecer técnico conclusivo acerca da proposta apresentada, da compatibilidade dos valores previstos com os preços praticados no mercado, da viabilidade de execução, da coerência entre metas, cronograma e orçamento, bem como dos demais aspectos técnicos, artísticos, culturais e administrativos previstos nos critérios de avaliação de cada edital, incluindo editais de fomento, premiação, bolsas culturais, manutenção de grupos, reconhecimento cultural e demais mecanismos de incentivo cultural.",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALINE DA SILVA FELIPE",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312243 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO: realizada com os pareceristas responsáveis pela prestação dos serviços de avaliação técnica de projetos culturaise candidaturas na etapa de seleção a identificação de aspectos relevantes das propostas nos editais e chamamentos públicos promovidos pelo Município de Teixeira de Freitas.",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALINE DA SILVA FELIPE",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312242 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS: compreendendo a análise técnica dosrecursos administrativos interpostos, reavaliação dos projetos culturais conforme os critérios estabelecidos nos editais e chamamentos públicos, exame das justificativas apresentadaspelos proponentes e emissão de parecer técnico fundamentado, opinando pela manutenção, retificação ou revisão do resultado preliminar.",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALINE DA SILVA FELIPE",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-200-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1415/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 07:53:50",
+      "data_conclusao": "07/12/2026 07:53:53",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da empresa 42.066.505 HANNA CLAUDIA FREITAS RODRIGUES para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5Dr_AdmbMqt7325%2Fwb6J6JBMYv_A0LM5JVVBb70Tadg4O8kU7I%2F2VZoZ0XmzJmWfBIbnzMRHbZB98DxJwQV70YrD8Lww51DbIFkGYOC0CTYbY%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312239 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS: realizada através da atribuição fundamentada de notas aos quesitos descritos nos editais de seleção, com o intuito de verificar o atendimento às diretrizes do Edital em andamento realizado pela Secretaria Municipal de Cultura e Turismo de Teixeira de Freitas-BA, bem como a análise técnica da planilha orçamentária, quando for o caso, na qual caberá ao profissional emitir parecer técnico sobre a proposta, bem como sobre a compatibilidade dos preços apresentados na planilha orçamentária do projeto com os valores praticados pelo mercado e outros aspectos relevantes descritos nos critérios de avaliação de cada edital. Compreende, ainda, a análise técnica da planilha orçamentária, quando couber, cabendo ao profissional emitir parecer técnico conclusivo acerca da proposta apresentada, da compatibilidade dos valores previstos com os preços praticados no mercado, da viabilidade de execução, da coerência entre metas, cronograma e orçamento, bem como dos demais aspectos técnicos, artísticos, culturais e administrativos previstos nos critérios de avaliação de cada edital, incluindo editais de fomento, premiação, bolsas culturais, manutenção de grupos, reconhecimento cultural e demais mecanismos de incentivo cultural.",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "PIRA PRODUCOES LTDA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312240 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO: realizada com os pareceristas responsáveis pela prestação dos serviços de avaliação técnica de projetos culturais e candidaturas na etapa de seleção a identificação de aspectos relevantes das propostas nos editais e chamamentos públicos promovidos pelo Município de Teixeira de Freitas.",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "PIRA PRODUCOES LTDA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312241 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS: compreendendo a análise técnica dos recursos administrativos interpostos, reavaliação dos projetos culturais conforme os critérios estabelecidos nos editais e chamamentos públicos, exame das justificativas apresentadaspelos proponentes e emissão de parecer técnico fundamentado, opinando pela manutenção, retificação ou revisão do resultado preliminar.",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "PIRA PRODUCOES LTDA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-199-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1414/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 07:42:48",
+      "data_conclusao": "07/12/2026 07:42:52",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação do parecerista ALEXSANDRO ROCHA DOS SANTOS GUEDES para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 011/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DoH06Q5OlX6q4rkMTPiB%2FtLELJrk5KAkRxmkvFijG29BmVRUp%2F4TR4B1AMq3qpUeQw2NOuc5tyqK%2F%2FEe9gBFAJu%2FbhJpYLOVgiKrd79iKeb4%3D",
+      "total_itens": 3,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "9903312236 SERVIÇO DE AVALIAÇÃO TÉCNICA DE PROJETOS CULTURAIS E CANDIDATURAS NA ETAPA DE SELEÇÃO A IDENTIFICAÇÃO DE ASPECTOS RELEVANTES DAS PROPOSTAS: realizada através da atribuição fundamentada de notas aos quesitos descritos nos editais de seleção, com o intuito de verificar o atendimento às diretrizes do Edital em andamento realizado pela Secretaria Municipal de Cultura e Turismo de Teixeira de Freitas-BA, bem como a análise técnica da planilha orçamentária, quando for o caso, na qual caberá ao profissional emitir parecer técnico sobre  proposta, bem como sobre a compatibilidade dos preços apresentados na planilha orçamentária do projeto com os valores praticados pelo mercado e outros aspectos relevantes descritos nos critérios de avaliação de cada edital. Compreende, ainda, a análise técnica da planilha orçamentária, quando couber, cabendo ao profissional emitir parecer técnico conclusivo acerca da proposta apresentada, da compatibilidade dos valores previstos com os preços praticados no mercado, da viabilidadede execução, da coerência entre metas, cronograma e orçamento, bem como dos demais aspectos técnicos, artísticos, culturais e administrativos previstos nos critérios de avaliação de cada edital, incluindo editais de fomento, premiação, bolsas culturais, manutenção de grupos, reconhecimento cultural e demais mecanismos de incentivo cultural.",
+          "quantidade": "30,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALEXSANDRO ROCHA DOS SANTOS GUEDES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "140,0000"
+        },
+        {
+          "numero": "2",
+          "descricao": "9903312237 PARTICIPAÇÃO EM REUNIÃO DE TRABALHO: realizada com os pareceristas responsáveis pela prestação dos serviços de avaliação técnica de projetos culturais e candidaturas na etapa de seleção a identificação de aspectos relevantes das propostas nos editais e chamamentos públicos promovidos pelo Município de Teixeira de Freitas.",
+          "quantidade": "1,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALEXSANDRO ROCHA DOS SANTOS GUEDES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "116,6700"
+        },
+        {
+          "numero": "3",
+          "descricao": "9903312238 PRESTAÇÃO DE SERVIÇO ESPECIALIZADO DE PARECERISTA PARA ATUAÇÃO NA FASE RECURSAL DE PROJETOS CULTURAIS: compreendendo a análise técnica dos recursos administrativos interpostos, reavaliação dos projetos culturais conforme os critérios estabelecidos nos editais e chamamentos públicos, exame das justificativas apresentadaspelos proponentes e emissão de parecer técnico fundamentado, opinando pela manutenção, retificação ou revisão do resultado preliminar.",
+          "quantidade": "5,0000",
+          "unidade": "SERV",
+          "fornecedor": "ALEXSANDRO ROCHA DOS SANTOS GUEDES",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "52,0000"
+        }
+      ]
+    },
+    {
+      "id": "2IL-198-2026",
+      "promotor": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+      "numero_adm": "1407/2026",
+      "modalidade": "INEXIGIBILIDADE",
+      "status": "CONCLUÍDA",
+      "coordenador": "ISLA LIMA SILVA",
+      "autoridade": "MARCELO GUSMÃO PONTES BELITARDO",
+      "ano_referencia": "2026",
+      "data_publicacao": "07/12/2026 07:29:16",
+      "data_conclusao": "07/12/2026 07:29:23",
+      "artigo": "Art. 74º",
+      "inciso": "IV",
+      "justificativa": "Art. 74, inciso IV, da Lei nº 14.133/2021; no art. 79, inciso I, da Lei nº 14.133/2021 e no Decreto Municipal nº 85/2024.",
+      "legislacao": "Lei nº 14.133",
+      "objeto": "Contratação da THE ENDERDOGS para atender as demandas da Secretaria Municipal de Cultura e Turismo, conforme Edital 014/2026.",
+      "observacao": "",
+      "link": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=%5Bgkz%5DQEyUnHl%2FKSFUAwIzJPM1XZV6QOOYzsplSdHeYyy80gmJwtfgY7KjFs0gjX79%2FgYJ24ldsUx_THpOrtZ12zM1NCIiVBQ6nIoCYD3JH1ABk5M%3D",
+      "total_itens": 1,
+      "itens": [
+        {
+          "numero": "1",
+          "descricao": "100200509 Banda Formada com no Mínimo 5 Integrantes Músicos: Música: Um vocal solo ou dividido em dupla em harmonia, com demais integrantes músicos instrumentistas. Para públicos e shows maiores. O repertório poderá ser único ou variado a ser combinado com a Contratante, para eventos de médio a grande porte. Duração: 3 horas de duração, com possibilidade de intervalos de até 15 minutos.",
+          "quantidade": "2,0000",
+          "unidade": "SERV",
+          "fornecedor": "63.792.621 ARTHUR SOUSA DA SILVA",
+          "marca": "NÃO SE APLICA",
+          "modelo": "NÃO SE APLICA",
+          "valor": "4000,0000"
         }
       ]
     }
